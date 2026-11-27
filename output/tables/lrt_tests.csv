@@ -1,0 +1,21 @@
+"test","chi2","df","p"
+"occasion (does % correct change over time?)",23.8107824022518,3,2.73583394132273e-05
+"occasion (does % wrong change over time?)",0.820990139465721,3,0.844440161114204
+"occasion (does % idk change over time?)",22.2222196621724,3,5.86419015493684e-05
+"occasion x teacher (do gains differ by teacher?)",13.9464576428854,3,0.00297894640832285
+"occasion x wave (do gains differ by wave?)",1.89629705041716,3,0.594207031420389
+"occasion x teacher x wave (is the teacher gap the same in both waves?)",8.16134063321442,4,0.0858436971248067
+"occasion x domain (do AI and technical literacy gain differently?)",4.75279275133835,3,0.190820019505915
+"occasion x domain x teacher (does the teacher gap differ by domain?)",0.687299909282046,3,0.876186995442207
+"occasion x category (do the content categories differ in change?)",12.9271744192838,18,0.795881121266028
+"occasion x gender (do girls and boys gain differently?)",4.44191518276693,3,0.217530205888407
+"occasion x age (does gain depend on age?)",3.01951612753055,3,0.388625949976448
+"occasion x engagement (does engagement change the gain?)",1.32563103435314,3,0.723055918636764
+"occasion x participation (does participation change the gain?)",6.88067417621915,3,0.0757999251259719
+"within-student MAILS change (subjective and objective move together?)",1.31731641946135,1,0.251074237937543
+"between-student MAILS level",0.544572834869541,1,0.460543749623029
+"occasion x pressure (does pressure change the gain?)",11.2181197781038,3,0.0106030384014489
+"occasion x pressure, adjusted for engagement and participation",9.45295933795205,3,0.0238370958623209
+"occasion x pressure x teacher (does the pressure effect differ by teacher?)",5.54015646360676,4,0.236222179229588
+"occasion x pressure x wave (does the pressure effect differ by wave?)",5.05458970700056,4,0.281741975669358
+"occasion x teacher rating (larger gains where the teacher rated learning higher?)",0.0441440618856177,1,0.833585814412307

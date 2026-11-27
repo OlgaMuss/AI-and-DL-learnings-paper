@@ -1,0 +1,11 @@
+question_ID,teacher,count,mean,min,max
+difficulty_1,Teacher 1,10,3.4,2.0,5.0
+difficulty_1,Teacher 2,12,3.25,1.0,5.0
+difficulty_2,Teacher 1,10,3.7,2.0,5.0
+difficulty_2,Teacher 2,12,3.5,2.0,4.0
+engagement,Teacher 1,10,3.4,2.0,5.0
+engagement,Teacher 2,12,3.42,2.0,5.0
+learning,Teacher 1,10,4.1,3.0,5.0
+learning,Teacher 2,12,3.67,3.0,4.0
+questions,Teacher 1,10,3.2,2.0,5.0
+questions,Teacher 2,12,2.83,2.0,4.0

@@ -1,0 +1,48 @@
+# --- Generated / heavy (recreated by running the notebooks) ---
+models/
+data/intermediate/
+output/figures/paper/_to_delete/
+
+# --- Local sync snapshots (not part of the public repo) ---
+.sync/
+*.tgz
+
+# --- Never public: real names used by scripts/00_deidentify.py ---
+scripts/extra_names.local.txt
+scripts/names.local.json
+*.local.json
+*.local.txt
+
+# --- Internal analysis plan (kept private) ---
+method.md
+
+# --- Third-party material (copyrighted, not ours to redistribute) ---
+Publishing journal/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# --- R ---
+.Rhistory
+.RData
+.Rproj.user/
+
+# --- OS / editors / Office lock files ---
+.DS_Store
+Thumbs.db
+~$*
+.~lock.*
+.vscode/
+.idea/
+
+# --- Kept private until publication / internal working notes ---
+manuscript/*
+!manuscript/supplementary_v1.md
+!manuscript/supplementary_v1.docx
+journal/
+reports/

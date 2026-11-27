@@ -1,0 +1,3 @@
+test,complete,with_gaps,n_complete,n_gaps,p
+"T1 % correct, complete vs with gaps (Mann-Whitney)",26.46574440052701,22.444946357989835,36.0,21.0,0.30415241455305353
+complete vs with gaps by teacher (Fisher exact),,,,,0.7870810489191853

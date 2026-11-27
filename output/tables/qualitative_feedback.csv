@@ -1,0 +1,886 @@
+role,teacher,wave,week,who,prompt,text_DE,text_EN
+student,Teacher 1,Wave 1,1,8,Student weekly: what did you like?,Marty bauen nur das,"Building Marty, only that"
+student,Teacher 1,Wave 1,1,3,Student weekly: what did you like?,Das wir anfangen durften zu bauen,That we were allowed to start building
+student,Teacher 1,Wave 1,1,14,Student weekly: what did you like?,bauen,building
+student,Teacher 1,Wave 1,1,13,Student weekly: what did you like?,Bauen,Building
+student,Teacher 1,Wave 1,1,5,Student weekly: what did you like?,Das Bauen vom Roboter,Building the robot
+student,Teacher 1,Wave 1,1,10,Student weekly: what did you like?,Marty zu bauen,Building Marty
+student,Teacher 1,Wave 1,1,1,Student weekly: what did you like?,"Der Roboter, das sie fertig war","The robot, that it was finished"
+student,Teacher 1,Wave 1,1,2,Student weekly: what did you like?,Das mit dem Kabeln und mit dem Schraubenzieher,The thing with the cables and the screwdriver
+student,Teacher 1,Wave 1,1,9,Student weekly: what did you like?,das selbständige lernen und das wir nicht schreiben müssen,the independent learning and that we don't have to write
+student,Teacher 1,Wave 1,1,15,Student weekly: what did you like?,Roboter bauen,Building the robot
+student,Teacher 1,Wave 1,1,7,Student weekly: what did you like?,Das knie,The knee
+student,Teacher 1,Wave 1,1,12,Student weekly: what did you like?,Das bauen und das bauen,The building and the building
+student,Teacher 1,Wave 1,1,16,Student weekly: what did you like?,Alles und die teile,Everything and the parts
+student,Teacher 1,Wave 1,1,6,Student weekly: what did you like?,Bauen,Building
+student,Teacher 1,Wave 1,1,4,Student weekly: what did you like?,Das bauen und die viedeos,The building and the videos
+student,Teacher 1,Wave 2,1,51,Student weekly: what did you like?,"Die coolen Sticker, Marty der Roboter","The cool stickers, Marty the robot"
+student,Teacher 1,Wave 2,1,61,Student weekly: what did you like?,Tanzen und schiessen,Dancing and shooting
+student,Teacher 1,Wave 2,1,58,Student weekly: what did you like?,Marty austesten und mit ihm zu experimentieren.,Testing Marty out and experimenting with him
+student,Teacher 1,Wave 2,1,53,Student weekly: what did you like?,Das er getanzt hat und das man ihm Sticker draufkleben konnte.,That he danced and that you could stick stickers on him
+student,Teacher 1,Wave 2,1,54,Student weekly: what did you like?,Nicht der Fragebogen,Not the questionnaire
+student,Teacher 1,Wave 2,1,60,Student weekly: what did you like?,Mit dem Roboter zu arbeiten,Working with the robot
+student,Teacher 1,Wave 2,1,49,Student weekly: what did you like?,Die Sticker drauf kleben.,Sticking the stickers on
+student,Teacher 1,Wave 2,1,50,Student weekly: what did you like?,Das [name] the ||||. zu designen und das ausprobieren mit dem Roboter,Designing [name] the |||| and trying it out with the robot
+student,Teacher 1,Wave 2,1,56,Student weekly: what did you like?,Der Roboter und das der tanzen kann,The robot and that he can dance
+student,Teacher 1,Wave 2,1,62,Student weekly: what did you like?,"Die Interaktion mit dem Roboter „Marty“ fande ich sehr spannend weil ich das erste Mal mit einem Roboter physikalisch interagiert habe. Außerdem das anfangen von lernen wie, was und wo bei einem Roboter hat mir sehr Spaß gemacht.","I found the interaction with the robot 'Marty' very exciting because it was the first time I physically interacted with a robot. Also, starting to learn how, what and where with a robot was a lot of fun"
+student,Teacher 1,Wave 2,1,59,Student weekly: what did you like?,"Die Roboter zu steuern 
+Besser zu verstehen wie so ein Roboter funktioniert",Controlling the robots. Understanding better how such a robot works
+student,Teacher 1,Wave 2,1,55,Student weekly: what did you like?,Unser Roboter mit Stickern kleben,Sticking stickers on our robot
+student,Teacher 1,Wave 2,1,57,Student weekly: what did you like?,"Ich finde es interessant das die Roboter so viel konnten
+
+Und die Roboter so einfach zu scheuern sind",I find it interesting that the robots could do so much. And that the robots are so easy to control
+student,Teacher 1,Wave 1,1,8,Student weekly: what was difficult?,Der Frage Bogen zu lange,The questionnaire too long
+student,Teacher 1,Wave 1,1,3,Student weekly: what was difficult?,Das in der Anleitung was unklar war,That something was unclear in the instructions
+student,Teacher 1,Wave 1,1,5,Student weekly: what was difficult?,Ich fande nichst schwierig es hat mir sehr gefallen,"I didn't find anything difficult, I really liked it"
+student,Teacher 1,Wave 1,1,10,Student weekly: what was difficult?,nchts,nothing
+student,Teacher 1,Wave 1,1,1,Student weekly: what was difficult?,Mehr gebaut,Built more
+student,Teacher 1,Wave 1,1,2,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,1,9,Student weekly: what was difficult?,nichts,nothing
+student,Teacher 1,Wave 1,1,15,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 1,1,7,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,1,12,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,1,16,Student weekly: what was difficult?,Das am ende,That at the end
+student,Teacher 1,Wave 1,1,6,Student weekly: what was difficult?,Fragebogen,Questionnaire
+student,Teacher 1,Wave 1,1,4,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,1,51,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,1,61,Student weekly: what was difficult?,Schnelligkeit,Speed
+student,Teacher 1,Wave 2,1,53,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 2,1,54,Student weekly: what was difficult?,Farbsensor kaputt,Colour sensor broken
+student,Teacher 1,Wave 2,1,60,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,1,49,Student weekly: what was difficult?,"Das programmieren, also das er die Sachen dann macht.","The programming, i.e. that he then does the things"
+student,Teacher 1,Wave 2,1,50,Student weekly: what was difficult?,war alles ok,everything was ok
+student,Teacher 1,Wave 2,1,56,Student weekly: what was difficult?,Die Gruppen,The groups
+student,Teacher 1,Wave 2,1,62,Student weekly: what was difficult?,Keine Beschwerben.,No complaints
+student,Teacher 1,Wave 2,1,59,Student weekly: what was difficult?,"Den langen Fragebogen 
+Zu verstehen wie der Roboter funktioniert",The long questionnaire. Understanding how the robot works
+student,Teacher 1,Wave 2,1,55,Student weekly: what was difficult?,Eigentlich war nichts schwierig,Actually nothing was difficult
+student,Teacher 1,Wave 2,1,57,Student weekly: what was difficult?,Keine ahnung,No idea
+student,Teacher 1,Wave 1,2,13,Student weekly: what did you like?,Roboter Bauen,Building the robot
+student,Teacher 1,Wave 1,2,15,Student weekly: what did you like?,Roboter bauen,Building the robot
+student,Teacher 1,Wave 1,2,7,Student weekly: what did you like?,Das bein von marty zu bauen,Building Marty's leg
+student,Teacher 1,Wave 1,2,9,Student weekly: what did you like?,das bauen,the building
+student,Teacher 1,Wave 1,2,4,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 1,Wave 1,2,11,Student weekly: what did you like?,Roboter bauen,Building the robot
+student,Teacher 1,Wave 1,2,1,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 1,Wave 1,2,8,Student weekly: what did you like?,Marty sein Bein fertig und das wir jetzt Pause haben,Marty's leg finished and that we now have a break
+student,Teacher 1,Wave 1,2,12,Student weekly: what did you like?,Das bauen und das bauen,The building and the building
+student,Teacher 1,Wave 1,2,6,Student weekly: what did you like?,Das bauen,The building
+student,Teacher 1,Wave 1,2,3,Student weekly: what did you like?,Das meine gruppe schone beide beine und beide arme fertig hab und das wir nächstes mal wahrscheinlich fertig sind,That my group already has both legs and both arms finished and that we'll probably be finished next time
+student,Teacher 1,Wave 1,2,10,Student weekly: what did you like?,denn roboter zu bauenbauen,building the robot
+student,Teacher 1,Wave 1,2,16,Student weekly: what did you like?,Das bauen mit dem roboter,Building with the robot
+student,Teacher 1,Wave 2,2,60,Student weekly: what did you like?,Elfmeterschießen und halten,Penalty shootout and saving
+student,Teacher 1,Wave 2,2,62,Student weekly: what did you like?,Interagieren mit Marty & über KI reden,Interacting with Marty & talking about AI
+student,Teacher 1,Wave 2,2,51,Student weekly: what did you like?,Die sticker von marty,Marty's stickers
+student,Teacher 1,Wave 2,2,54,Student weekly: what did you like?,.,.
+student,Teacher 1,Wave 2,2,59,Student weekly: what did you like?,"Wieder Marty kennenzulernen 
+Das Elfmeterschießen",Getting to know Marty again. The penalty shootout
+student,Teacher 1,Wave 2,2,49,Student weekly: what did you like?,…,…
+student,Teacher 1,Wave 2,2,55,Student weekly: what did you like?,Schiedsrichter und schießen,Referee and shooting
+student,Teacher 1,Wave 2,2,53,Student weekly: what did you like?,Fußball und Schiedsrichter,Football and referee
+student,Teacher 1,Wave 2,2,58,Student weekly: what did you like?,Elfmeter schießen und dinge über KI zu erfahren,Penalty shootout and learning things about AI
+student,Teacher 1,Wave 2,2,50,Student weekly: what did you like?,Fußballturnier,Football tournament
+student,Teacher 1,Wave 2,2,61,Student weekly: what did you like?,Elfmeter schiessem,Penalty shootout
+student,Teacher 1,Wave 2,2,57,Student weekly: what did you like?,Die einfache Steuerung und die. Nette Frau [name],The simple control and the nice women
+student,Teacher 1,Wave 1,2,13,Student weekly: what was difficult?,Länger Rovoter Bauen weniger Therorie,"Build the robot longer, less theory"
+student,Teacher 1,Wave 1,2,15,Student weekly: what was difficult?,Theorie,Theory
+student,Teacher 1,Wave 1,2,7,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,2,4,Student weekly: what was difficult?,Theorie,Theory
+student,Teacher 1,Wave 1,2,1,Student weekly: what was difficult?,Mehr gebaut und länger gebaut,Built more and built longer
+student,Teacher 1,Wave 1,2,8,Student weekly: what was difficult?,Nichts war alles Tip top,"Nothing, everything was tip-top"
+student,Teacher 1,Wave 1,2,12,Student weekly: what was difficult?,Das lernen,The learning
+student,Teacher 1,Wave 1,2,6,Student weekly: what was difficult?,thoerie,theory
+student,Teacher 1,Wave 1,2,3,Student weekly: what was difficult?,Das wir so lange Theorie gemacht haben,That we did theory for so long
+student,Teacher 1,Wave 1,2,16,Student weekly: what was difficult?,Das grad am ende,That right at the end
+student,Teacher 1,Wave 2,2,60,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,2,62,Student weekly: what was difficult?,Beim Fußball bisschen bessere Regeln und die mehr klar sind,"In football, slightly better rules that are clearer"
+student,Teacher 1,Wave 2,2,51,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,2,54,Student weekly: what was difficult?,Kenne ich halt schon.,I already know it
+student,Teacher 1,Wave 2,2,59,Student weekly: what was difficult?,"Was Ki ist und was nicht
+ 
+Einstieg in die KI war nicht so spannend",What AI is and what isn't. The introduction to AI was not so exciting
+student,Teacher 1,Wave 2,2,49,Student weekly: what was difficult?,"Kein Fußballspiel,…","No football game,…"
+student,Teacher 1,Wave 2,2,55,Student weekly: what was difficult?,Nichts war schwer,Nothing was hard
+student,Teacher 1,Wave 2,2,53,Student weekly: what was difficult?,Die arbeits Blätter,The worksheets
+student,Teacher 1,Wave 2,2,58,Student weekly: what was difficult?,X,X
+student,Teacher 1,Wave 2,2,50,Student weekly: what was difficult?,längeres turnier mit richtigen spielen nicht mit elfmeterschießen. Sonst war ok,"longer tournament with proper games, not with penalty shootouts. Otherwise it was ok"
+student,Teacher 1,Wave 2,2,61,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 2,2,57,Student weekly: what was difficult?,den schuss anders getroffden,the shot taken differently
+student,Teacher 1,Wave 1,3,3,Student weekly: what did you like?,Das wir den Marty fertig gemacht haben. Das wir so schnell waren,That we finished Marty. That we were so fast
+student,Teacher 1,Wave 1,3,10,Student weekly: what did you like?,marty testen marty fertig bauen,"testing Marty, finishing building Marty"
+student,Teacher 1,Wave 1,3,1,Student weekly: what did you like?,Marty fertig,Marty finished
+student,Teacher 1,Wave 1,3,5,Student weekly: what did you like?,Das der Roboter Marty fertig geworden ist,That the robot Marty got finished
+student,Teacher 1,Wave 1,3,8,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 1,Wave 1,3,16,Student weekly: what did you like?,Das meiste,Most of it
+student,Teacher 1,Wave 1,3,4,Student weekly: what did you like?,Das bauen,The building
+student,Teacher 1,Wave 1,3,15,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 1,Wave 1,3,12,Student weekly: what did you like?,Das bauen,The building
+student,Teacher 1,Wave 1,3,7,Student weekly: what did you like?,Kopf und beine,Head and legs
+student,Teacher 1,Wave 1,3,13,Student weekly: what did you like?,"Bauen, Martys erster Test","Building, Marty's first test"
+student,Teacher 1,Wave 1,3,6,Student weekly: what did you like?,Kopf zusammenbauen,Assembling the head
+student,Teacher 1,Wave 2,3,51,Student weekly: what did you like?,Die Parcours,The parkours
+student,Teacher 1,Wave 2,3,60,Student weekly: what did you like?,Alles,Everything
+student,Teacher 1,Wave 2,3,50,Student weekly: what did you like?,War alles Gut,Everything was good
+student,Teacher 1,Wave 2,3,54,Student weekly: what did you like?,Hindernislauf.,Obstacle course
+student,Teacher 1,Wave 2,3,49,Student weekly: what did you like?,Der Parkour,The parkour
+student,Teacher 1,Wave 2,3,62,Student weekly: what did you like?,Mir Marty arbeiten und die Verschiedenen Hindernisse,Working with Marty and the different obstacles
+student,Teacher 1,Wave 2,3,56,Student weekly: what did you like?,Das ich pakur gewonnen hab,That I won the parkour
+student,Teacher 1,Wave 2,3,59,Student weekly: what did you like?,"Das Parcour bauen 
+Und durch den parcour steuern",Building the parkour and steering through the parkour
+student,Teacher 1,Wave 2,3,58,Student weekly: what did you like?,Spielen mit marty und das tunier,Playing with Marty and the tournament
+student,Teacher 1,Wave 2,3,57,Student weekly: what did you like?,Das kleben und der Parcour,The gluing and the parkour
+student,Teacher 1,Wave 1,3,3,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 1,3,10,Student weekly: what was difficult?,Marty verbesseren das er nicht so viel unfält,Improve Marty so he doesn't fall over so much
+student,Teacher 1,Wave 1,3,1,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 1,3,5,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,3,8,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,3,4,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,3,15,Student weekly: what was difficult?,Theorie,Theory
+student,Teacher 1,Wave 1,3,12,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,3,7,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,3,6,Student weekly: what was difficult?,Beine,Legs
+student,Teacher 1,Wave 2,3,51,Student weekly: what was difficult?,Viel Theorie,A lot of theory
+student,Teacher 1,Wave 2,3,60,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,3,50,Student weekly: what was difficult?,Bei Tisch Eins gab es Schiebung!!!!!!!!!!!!!!!!!,At table one there was rigging!!!!!!!!!!!!!!!!!
+student,Teacher 1,Wave 2,3,54,Student weekly: what was difficult?,Gruppe 4 Scam.,Group 4 scam
+student,Teacher 1,Wave 2,3,62,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,3,59,Student weekly: what was difficult?,Das Roboter erklären,Explaining the robot
+student,Teacher 1,Wave 2,3,58,Student weekly: what was difficult?,X,X
+student,Teacher 1,Wave 2,3,57,Student weekly: what was difficult?,unauffällig kleben,sticking discreetly
+student,Teacher 1,Wave 1,4,5,Student weekly: what did you like?,Es hat Spaß gemacht Marty zu testen,It was fun testing Marty
+student,Teacher 1,Wave 1,4,4,Student weekly: what did you like?,Programmieren,Programming
+student,Teacher 1,Wave 1,4,9,Student weekly: what did you like?,das programiren,the programming
+student,Teacher 1,Wave 1,4,15,Student weekly: what did you like?,Marty testen,Testing Marty
+student,Teacher 1,Wave 1,4,1,Student weekly: what did you like?,Marty und programieren,Marty and programming
+student,Teacher 1,Wave 1,4,7,Student weekly: what did you like?,Alles,Everything
+student,Teacher 1,Wave 1,4,2,Student weekly: what did you like?,Das Fußball spielen und dann noch das Geräusche suchen,Playing football and then also searching for the sounds
+student,Teacher 1,Wave 1,4,13,Student weekly: what did you like?,Marty Testen,Testing Marty
+student,Teacher 1,Wave 1,4,3,Student weekly: what did you like?,Das wir Fußball gespielt haben mit den robotern,That we played football with the robots
+student,Teacher 1,Wave 1,4,6,Student weekly: what did you like?,Das Fußball spielen,Playing football
+student,Teacher 1,Wave 1,4,12,Student weekly: what did you like?,Das Rumexperimentieren mit dem Roboter,Experimenting with the robot
+student,Teacher 1,Wave 1,4,8,Student weekly: what did you like?,Marty testen und Fußball,Testing Marty and football
+student,Teacher 1,Wave 1,4,11,Student weekly: what did you like?,Mit Roboter spielen und Roboter bauen,Playing with the robot and building the robot
+student,Teacher 1,Wave 1,4,16,Student weekly: what did you like?,Das fußball spielem mit den robotern,Playing football with the robots
+student,Teacher 1,Wave 2,4,49,Student weekly: what did you like?,.,.
+student,Teacher 1,Wave 2,4,50,Student weekly: what did you like?,Der Escape,The escape
+student,Teacher 1,Wave 2,4,53,Student weekly: what did you like?,?,?
+student,Teacher 1,Wave 2,4,59,Student weekly: what did you like?,"Das Escape Room Spiel 
+Den Code zu knacken",The escape room game. Cracking the code
+student,Teacher 1,Wave 2,4,62,Student weekly: what did you like?,Mit Marty arbeiten und verschiedene Sachen machen und auszuprobieren,Working with Marty and doing and trying out different things
+student,Teacher 1,Wave 2,4,55,Student weekly: what did you like?,Die Gruppenarbeit und das Spiel,The group work and the game
+student,Teacher 1,Wave 2,4,58,Student weekly: what did you like?,Escapem mit marty und die infos über Ki,Escape with Marty and the info about AI
+student,Teacher 1,Wave 2,4,54,Student weekly: what did you like?,.,.
+student,Teacher 1,Wave 2,4,61,Student weekly: what did you like?,Zusammenarbeit,Teamwork
+student,Teacher 1,Wave 1,4,5,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,4,4,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,4,15,Student weekly: what was difficult?,Theorie,Theory
+student,Teacher 1,Wave 1,4,1,Student weekly: what was difficult?,Fragebogen,Questionnaire
+student,Teacher 1,Wave 1,4,7,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,4,2,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,4,3,Student weekly: what was difficult?,Das wir solang was theoretisch gemacht haben,That we did something theoretical for so long
+student,Teacher 1,Wave 1,4,6,Student weekly: what was difficult?,nichts,nothing
+student,Teacher 1,Wave 1,4,12,Student weekly: what was difficult?,Der Fragebogen,The questionnaire
+student,Teacher 1,Wave 1,4,8,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,4,11,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,4,16,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,4,49,Student weekly: what was difficult?,Die Frage Stellung.,The question wording
+student,Teacher 1,Wave 2,4,50,Student weekly: what was difficult?,Die Fragestellung war schwierig.,The question was difficult
+student,Teacher 1,Wave 2,4,53,Student weekly: what was difficult?,.,.
+student,Teacher 1,Wave 2,4,59,Student weekly: what was difficult?,"Das ganze erklären am Anfang 
+Zum Teil zu wenig Info z",All the explaining at the beginning. Partly too little info
+student,Teacher 1,Wave 2,4,62,Student weekly: what was difficult?,Die Fragen beim escape room waren nicht sehr genau und man hatte Schwierigkeiten die Aufgabe zu lösen,The questions in the escape room were not very precise and one had difficulties solving the task
+student,Teacher 1,Wave 2,4,55,Student weekly: what was difficult?,Nichts ist schwierig und alles past,Nothing is difficult and everything fits
+student,Teacher 1,Wave 2,4,58,Student weekly: what was difficult?,Die aufgaben beim escape spiel besser erklärt zu bekommen,To get the tasks in the escape game explained better
+student,Teacher 1,Wave 2,4,54,Student weekly: what was difficult?,Fragestellung war Fehlerhaft wegen „Dance“ und „celebrate“.,The question was faulty because of 'Dance' and 'celebrate'
+student,Teacher 1,Wave 2,4,56,Student weekly: what was difficult?,"Weniger Präsentation, erst um 8:15 angefangen","Less presentation, only started at 8:15"
+student,Teacher 1,Wave 2,4,61,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 1,5,5,Student weekly: what did you like?,Das programmieren,The programming
+student,Teacher 1,Wave 1,5,7,Student weekly: what did you like?,Das proklamieren hat mir spaß gemacht,The programming was fun
+student,Teacher 1,Wave 1,5,13,Student weekly: what did you like?,"Sensoren, Marty Programmieren","Sensors, programming Marty"
+student,Teacher 1,Wave 1,5,11,Student weekly: what did you like?,Marty programmieren,Programming Marty
+student,Teacher 1,Wave 1,5,12,Student weekly: what did you like?,Das programieren .,The programming
+student,Teacher 1,Wave 1,5,4,Student weekly: what did you like?,Programmieren und die Sensoren austesten,Programming and testing out the sensors
+student,Teacher 1,Wave 1,5,15,Student weekly: what did you like?,Theorie und Fragebogen,Theory and questionnaire
+student,Teacher 1,Wave 1,5,3,Student weekly: what did you like?,Das wir was bei marty programieren konnten,That we could program something on Marty
+student,Teacher 1,Wave 1,5,6,Student weekly: what did you like?,Die Sounds einrichten,Setting up the sounds
+student,Teacher 1,Wave 1,5,10,Student weekly: what did you like?,marty steuern und programieren,controlling Marty and programming
+student,Teacher 1,Wave 1,5,14,Student weekly: what did you like?,programiren,programming
+student,Teacher 1,Wave 1,5,16,Student weekly: what did you like?,[name] hat mir geholfen,[name] helped me
+student,Teacher 1,Wave 1,5,8,Student weekly: what did you like?,[name] hat mir sehr geholfen,[name] helped me a lot
+student,Teacher 1,Wave 2,5,58,Student weekly: what did you like?,Coreo mit marty und programieren,Choreography with Marty and programming
+student,Teacher 1,Wave 2,5,60,Student weekly: what did you like?,Mit Marty arbeiten,Working with Marty
+student,Teacher 1,Wave 2,5,50,Student weekly: what did you like?,Das Programmieren und das testen,The programming and the testing
+student,Teacher 1,Wave 2,5,53,Student weekly: what did you like?,Lieder abspielen,Playing songs
+student,Teacher 1,Wave 2,5,49,Student weekly: what did you like?,Das Lied aussuchen,Choosing the song
+student,Teacher 1,Wave 2,5,62,Student weekly: what did you like?,Das anfangen vom programmieren und das neue Wissen zu erlernen.,Starting the programming and learning the new knowledge
+student,Teacher 1,Wave 2,5,59,Student weekly: what did you like?,"Mit den Befehlen zu arbeiteten 
+Mit dem Block Tool zu arbeiten",Working with the commands. Working with the block tool
+student,Teacher 1,Wave 2,5,54,Student weekly: what did you like?,.,.
+student,Teacher 1,Wave 2,5,55,Student weekly: what did you like?,Das loop   Und das mit den Farben,The loop and the thing with the colours
+student,Teacher 1,Wave 2,5,61,Student weekly: what did you like?,Zusammenarbeit,Teamwork
+student,Teacher 1,Wave 1,5,5,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,5,7,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,5,12,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,5,11,Student weekly: what was difficult?,Keine,
+student,Teacher 1,Wave 1,5,4,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,5,15,Student weekly: what was difficult?,Marty programmieren und den anderen zeigen was der Marty macht,Programming Marty and showing the others what Marty does
+student,Teacher 1,Wave 1,5,3,Student weekly: what was difficult?,Das der bewegungs Sensor nur manchmal funktioniert hat,That the motion sensor only worked sometimes
+student,Teacher 1,Wave 1,5,6,Student weekly: what was difficult?,Programmieren,Programming
+student,Teacher 1,Wave 1,5,10,Student weekly: what was difficult?,programieren,programming
+student,Teacher 1,Wave 1,5,16,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,5,8,Student weekly: what was difficult?,Beim programmieren,During programming
+student,Teacher 1,Wave 2,5,58,Student weekly: what was difficult?,X,X
+student,Teacher 1,Wave 2,5,60,Student weekly: what was difficult?,Nichts wirklich,Nothing really
+student,Teacher 1,Wave 2,5,50,Student weekly: what was difficult?,war alles ok,everything was ok
+student,Teacher 1,Wave 2,5,53,Student weekly: what was difficult?,In der Gruppe arbeiten weil sie mir nicht antworten,Working in the group because they don't answer me
+student,Teacher 1,Wave 2,5,49,Student weekly: what was difficult?,Die Präsentation nicht so lange,The presentation not so long
+student,Teacher 1,Wave 2,5,62,Student weekly: what was difficult?,Der theorie Part war langweilig und lang,The theory part was boring and long
+student,Teacher 1,Wave 2,5,59,Student weekly: what was difficult?,"Das der Gruppe vorzustellen
+Das erklären von allem",Presenting to the group. Explaining everything
+student,Teacher 1,Wave 2,5,54,Student weekly: what was difficult?,Die sogenannten „if-else Schaltungen“ wahren nur „if Schaltungen“.,The so-called 'if-else circuits' were only 'if circuits'
+student,Teacher 1,Wave 2,5,55,Student weekly: what was difficult?,Nichts ist schwer,Nothing is hard
+student,Teacher 1,Wave 2,5,61,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 1,6,13,Student weekly: what did you like?,Mit marty Reden/ Programmieren,Talking with Marty / programming
+student,Teacher 1,Wave 1,6,15,Student weekly: what did you like?,das sprechen ein bisschen,the talking a bit
+student,Teacher 1,Wave 1,6,7,Student weekly: what did you like?,Das prokramierung,The programming
+student,Teacher 1,Wave 1,6,8,Student weekly: what did you like?,Alles,Everything
+student,Teacher 1,Wave 1,6,2,Student weekly: what did you like?,Das eingeben mit den Augen Farben,Entering the eye colours
+student,Teacher 1,Wave 1,6,3,Student weekly: what did you like?,Das alles bei uns geklappt hat,That everything worked for us
+student,Teacher 1,Wave 1,6,10,Student weekly: what did you like?,"Programmieren, Mit marty sprechen","Programming, talking with Marty"
+student,Teacher 1,Wave 1,6,1,Student weekly: what did you like?,Marty beim sprechen und das Ende,Marty speaking and the end
+student,Teacher 1,Wave 1,6,5,Student weekly: what did you like?,Alles,Everything
+student,Teacher 1,Wave 1,6,6,Student weekly: what did you like?,Reden mit Marty,Talking with Marty
+student,Teacher 1,Wave 1,6,12,Student weekly: what did you like?,Das sprechen mit dem Roboter,Talking with the robot
+student,Teacher 1,Wave 1,6,16,Student weekly: what did you like?,Das reden,The talking
+student,Teacher 1,Wave 1,6,4,Student weekly: what did you like?,Programmieren,Programming
+student,Teacher 1,Wave 2,6,60,Student weekly: what did you like?,Alles,Everything
+student,Teacher 1,Wave 2,6,50,Student weekly: what did you like?,die programmier Zeit,the programming time
+student,Teacher 1,Wave 2,6,49,Student weekly: what did you like?,Das programmieren und das mit chatgbt reden,The programming and talking with ChatGPT
+student,Teacher 1,Wave 2,6,62,Student weekly: what did you like?,Das mit Chat GPT zu testen auf die Sicherheit. Das programmieren,Testing ChatGPT for safety. The programming
+student,Teacher 1,Wave 2,6,58,Student weekly: what did you like?,Programieren und Mit chat gpt reden,Programming and talking with ChatGPT
+student,Teacher 1,Wave 2,6,61,Student weekly: what did you like?,"Das programmieren 
+Chat gpt Fragen stellen",The programming. Asking ChatGPT questions
+student,Teacher 1,Wave 2,6,59,Student weekly: what did you like?,"Den Marty zu programmieren 
+Mit Chat gbt zu reden",Programming Marty. Talking with ChatGPT
+student,Teacher 1,Wave 2,6,54,Student weekly: what did you like?,Microcontroler programmieren war gut.,Programming microcontrollers was good
+student,Teacher 1,Wave 2,6,53,Student weekly: what did you like?,Mein Team hat mir geantwortet,My team answered me
+student,Teacher 1,Wave 2,6,57,Student weekly: what did you like?,Das mit Marty arbeiten und das wir mit dem computer gearbeitet haben,Working with Marty and that we worked with the computer
+student,Teacher 1,Wave 1,6,15,Student weekly: what was difficult?,Alles außer das Sprechen,Everything except the speaking
+student,Teacher 1,Wave 1,6,7,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,6,8,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,6,2,Student weekly: what was difficult?,Schwierig finde ich jetz nichts und anderst gemacht hätte ich gerne was der Roboter gemacht hat oder gesagt hat,"I don't find anything difficult now, and I would have liked to change what the robot did or said"
+student,Teacher 1,Wave 1,6,3,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 1,6,1,Student weekly: what was difficult?,Weniger zu [name] gedreht aber sonst ist alle sgut,"Turned less to [name], but otherwise everything is good"
+student,Teacher 1,Wave 1,6,5,Student weekly: what was difficult?,Das es nicht am  anfang funktioniert hat,That it didn't work at the beginning
+student,Teacher 1,Wave 1,6,6,Student weekly: what was difficult?,programmieren,programming
+student,Teacher 1,Wave 1,6,12,Student weekly: what was difficult?,Der Fragebogen ausfüllen,Filling out the questionnaire
+student,Teacher 1,Wave 1,6,16,Student weekly: what was difficult?,Das das reden länger gehen kann,That the talking can go on longer
+student,Teacher 1,Wave 1,6,4,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,6,60,Student weekly: what was difficult?,Das programmieren,The programming
+student,Teacher 1,Wave 2,6,50,Student weekly: what was difficult?,war alles okay,everything was okay
+student,Teacher 1,Wave 2,6,49,Student weekly: what was difficult?,Das unser Marty die Befehle nicht ausgeführt hat,That our Marty didn't execute the commands
+student,Teacher 1,Wave 2,6,62,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,6,58,Student weekly: what was difficult?,X,X
+student,Teacher 1,Wave 2,6,61,Student weekly: what was difficult?,Programmieren,Programming
+student,Teacher 1,Wave 2,6,59,Student weekly: what was difficult?,"Das erklären von allem 
+Das es manchmal mit dem programmieren nicht  geklappt hat",Explaining everything. That sometimes the programming didn't work
+student,Teacher 1,Wave 2,6,54,Student weekly: what was difficult?,"Manche Befehle haben nicht funktioniert.  Mit chatbot schreiben war nicht so spannend 
+.",Some commands didn't work. Writing with the chatbot was not so exciting
+student,Teacher 1,Wave 2,6,53,Student weekly: what was difficult?,?,?
+student,Teacher 1,Wave 1,7,7,Student LLM interaction: disliked,Nichts,Nothing
+student,Teacher 1,Wave 1,7,13,Student LLM interaction: disliked,marty versteht manche sachen falsch,Marty misunderstands some things
+student,Teacher 1,Wave 1,7,9,Student LLM interaction: disliked,Das er manche sachen nicht machen konnte,That he couldn't do some things
+student,Teacher 1,Wave 1,7,4,Student LLM interaction: disliked,Nichts,Nothing
+student,Teacher 1,Wave 1,7,14,Student LLM interaction: disliked,geht,it was okay
+student,Teacher 1,Wave 1,7,8,Student LLM interaction: disliked,Das er immer falsch geantwortet hat,That he always answered incorrectly
+student,Teacher 1,Wave 1,7,1,Student LLM interaction: disliked,Das wir über mickrocontroler geredet haben und ned über andere Sachen,That we talked about microcontrollers and not about other things
+student,Teacher 1,Wave 1,7,2,Student LLM interaction: disliked,Es gab nichts was mir nicht gefallen hat außer das er manchmal kacke redet,There was nothing I didn't like except that he sometimes talks crap
+student,Teacher 1,Wave 1,7,10,Student LLM interaction: disliked,Das er manchmal nicht versteht was wir meinen,That he sometimes doesn't understand what we mean
+student,Teacher 1,Wave 1,7,11,Student LLM interaction: disliked,Zu wenig praktische Arbeit,Too little practical work
+student,Teacher 1,Wave 1,7,15,Student LLM interaction: disliked,"Mehr Freiheit, das man nichts bestimmtes fragen muss sondern fragen darf was man will.","More freedom, that you don't have to ask something specific but can ask what you want"
+student,Teacher 1,Wave 1,7,12,Student LLM interaction: disliked,Nichts,Nothing
+student,Teacher 1,Wave 1,7,5,Student LLM interaction: disliked,So weit nichst,So far nothing
+student,Teacher 1,Wave 1,7,6,Student LLM interaction: disliked,dass wir ihm immer sagen mussten dass er deutsch sprechen sollen,that we always had to tell him to speak German
+student,Teacher 1,Wave 1,7,3,Student LLM interaction: disliked,Nix,Nothing
+student,Teacher 1,Wave 2,7,54,Student LLM interaction: disliked,Nein,No
+student,Teacher 1,Wave 2,7,59,Student LLM interaction: disliked,.,.
+student,Teacher 1,Wave 2,7,50,Student LLM interaction: disliked,?,?
+student,Teacher 1,Wave 2,7,49,Student LLM interaction: disliked,.,.
+student,Teacher 1,Wave 2,7,58,Student LLM interaction: disliked,X,X
+student,Teacher 1,Wave 2,7,56,Student LLM interaction: disliked,N,N
+student,Teacher 1,Wave 2,7,61,Student LLM interaction: disliked,Nix,Nothing
+student,Teacher 1,Wave 2,7,62,Student LLM interaction: disliked,Das man einen langen prompt schreiben muss für bessere Ergebnisse,That you have to write a long prompt for better results
+student,Teacher 1,Wave 2,7,53,Student LLM interaction: disliked,?,?
+student,Teacher 1,Wave 1,7,7,Student LLM interaction: liked,Sehr gut,Very good
+student,Teacher 1,Wave 1,7,13,Student LLM interaction: liked,Marty hat viel wissen,Marty has a lot of knowledge
+student,Teacher 1,Wave 1,7,9,Student LLM interaction: liked,Das er uns helfen kann,That he can help us
+student,Teacher 1,Wave 1,7,4,Student LLM interaction: liked,Das wir viele Informationen bekommen haben,That we got a lot of information
+student,Teacher 1,Wave 1,7,14,Student LLM interaction: liked,geht,it was okay
+student,Teacher 1,Wave 1,7,8,Student LLM interaction: liked,Alles außer eins,Everything except one
+student,Teacher 1,Wave 1,7,1,Student LLM interaction: liked,Das reden,The talking
+student,Teacher 1,Wave 1,7,2,Student LLM interaction: liked,Das er Reime erfunden hat,That he made up rhymes
+student,Teacher 1,Wave 1,7,10,Student LLM interaction: liked,mit ihm reden,talking to him
+student,Teacher 1,Wave 1,7,11,Student LLM interaction: liked,Nichts,Nothing
+student,Teacher 1,Wave 1,7,15,Student LLM interaction: liked,Das Marty Fragen ein bisschen,That Marty [answered] questions a bit
+student,Teacher 1,Wave 1,7,12,Student LLM interaction: liked,Das es lustig war,That it was funny
+student,Teacher 1,Wave 1,7,5,Student LLM interaction: liked,Das wir Eselsbrücken erstellt haben,That we created mnemonics
+student,Teacher 1,Wave 1,7,6,Student LLM interaction: liked,Dass wir mit Marty einfach sprechen konnten,That we could simply talk with Marty
+student,Teacher 1,Wave 1,7,3,Student LLM interaction: liked,Das er gut geredet hat,That he talked well
+student,Teacher 1,Wave 2,7,54,Student LLM interaction: liked,Nein,No
+student,Teacher 1,Wave 2,7,59,Student LLM interaction: liked,.,.
+student,Teacher 1,Wave 2,7,50,Student LLM interaction: liked,?,?
+student,Teacher 1,Wave 2,7,49,Student LLM interaction: liked,.,.
+student,Teacher 1,Wave 2,7,58,Student LLM interaction: liked,X,X
+student,Teacher 1,Wave 2,7,56,Student LLM interaction: liked,N,N
+student,Teacher 1,Wave 2,7,61,Student LLM interaction: liked,Das jeder gleich viel gemacht hat,That everyone did the same amount
+student,Teacher 1,Wave 2,7,62,Student LLM interaction: liked,Das wir die Eselsbrücke gemacht haben,That we made the mnemonic
+student,Teacher 1,Wave 2,7,53,Student LLM interaction: liked,?,?
+student,Teacher 1,Wave 1,7,7,Student project: didn't like,Nichts,Nothing
+student,Teacher 1,Wave 1,7,13,Student project: didn't like,Programmier,Programming
+student,Teacher 1,Wave 1,7,4,Student project: didn't like,Nichts,Nothing
+student,Teacher 1,Wave 1,7,14,Student project: didn't like,lernen mit fr [name],learning with Mrs [name]
+student,Teacher 1,Wave 1,7,8,Student project: didn't like,Programmieren eher nicht,Programming rather not
+student,Teacher 1,Wave 1,7,1,Student project: didn't like,Das Marty ned größer ist und er kein Dinosaurier ist,That Marty isn't bigger and he isn't a dinosaur
+student,Teacher 1,Wave 1,7,2,Student project: didn't like,Nichts hat mit nicht gefallen,Nothing I didn't like
+student,Teacher 1,Wave 1,7,10,Student project: didn't like,programieren,programming
+student,Teacher 1,Wave 1,7,11,Student project: didn't like,Programmieren,Programming
+student,Teacher 1,Wave 1,7,15,Student project: didn't like,"Die Theori, die Fragebögen und das Fragen nach der Eselsbrücke weil man nicht so viel Freiheit hatte","The theory, the questionnaires and asking for the mnemonic because you didn't have so much freedom"
+student,Teacher 1,Wave 1,7,12,Student project: didn't like,Nichts,Nothing
+student,Teacher 1,Wave 1,7,5,Student project: didn't like,Das er bei unserer Gruppe am Anfang nicht funktioniert hat,That he didn't work with our group at the beginning
+student,Teacher 1,Wave 1,7,6,Student project: didn't like,dass programmieren,the programming
+student,Teacher 1,Wave 1,7,3,Student project: didn't like,War gut,Was good
+student,Teacher 1,Wave 2,7,54,Student project: didn't like,Wenn etwas technisch nicht funktioniert,When something technically doesn't work
+student,Teacher 1,Wave 2,7,60,Student project: didn't like,Nichts,Nothing
+student,Teacher 1,Wave 2,7,59,Student project: didn't like,Das ganze erklären mit Theorie,All the explaining with theory
+student,Teacher 1,Wave 2,7,50,Student project: didn't like,das wir die martys nicht gebaut haben,that we didn't build the Martys
+student,Teacher 1,Wave 2,7,49,Student project: didn't like,"Die Gruppen Einteilung, die langen Theorie Präsentationen.","The group allocation, the long theory presentations"
+student,Teacher 1,Wave 2,7,58,Student project: didn't like,Die gruppen einteilung,The group allocation
+student,Teacher 1,Wave 2,7,56,Student project: didn't like,Theorie und programmieren,Theory and programming
+student,Teacher 1,Wave 2,7,61,Student project: didn't like,Viel Theorie,A lot of theory
+student,Teacher 1,Wave 2,7,62,Student project: didn't like,Das Fußball spielen und der escape room. Nicht alle mögen Fußball und die Stunde war da durch sehr langweilig und hat keinen Spaß gemacht. Der escape war sehr kompliziert und hat nicht so viel Sinn gemacht und dabei habe ich meinen Spaß verloren.,Playing football and the escape room. Not everyone likes football and the lesson was therefore very boring and not fun. The escape was very complicated and didn't make much sense and I lost my fun in the process.
+student,Teacher 1,Wave 2,7,53,Student project: didn't like,Das ich ohne meine Freunde war und ich das meiste nicht gecheckt habe weil die Theorie nicht so gestaltet war das man es versteht als jemand der sich noch nie mit solchen Themen nicht auseinandergesetzt hat.,That I was without my friends and I didn't get most of it because the theory was not designed so that you understand it as someone who has never dealt with such topics.
+student,Teacher 1,Wave 1,7,7,Student project: liked best,Das bauen und programmieren,The building and programming
+student,Teacher 1,Wave 1,7,13,Student project: liked best,"Marty Bauen, Erste Tests","Building Marty, first tests"
+student,Teacher 1,Wave 1,7,4,Student project: liked best,Das bauen,The building
+student,Teacher 1,Wave 1,7,14,Student project: liked best,sounds,sounds
+student,Teacher 1,Wave 1,7,8,Student project: liked best,Bauen,Building
+student,Teacher 1,Wave 1,7,1,Student project: liked best,Das wir die ersten waren,That we were the first
+student,Teacher 1,Wave 1,7,2,Student project: liked best,Das bauen das fande ich am besten weil mehr Spaß als alles andere gemacht hat,"The building, I liked that best because it was more fun than everything else"
+student,Teacher 1,Wave 1,7,10,Student project: liked best,Marty bauen,Building Marty
+student,Teacher 1,Wave 1,7,11,Student project: liked best,Marty bauen,Building Marty
+student,Teacher 1,Wave 1,7,15,Student project: liked best,Das Bauen und Programme ausführen,The building and running programs
+student,Teacher 1,Wave 1,7,12,Student project: liked best,Das alles mit dem Roboter,Everything with the robot
+student,Teacher 1,Wave 1,7,5,Student project: liked best,Das bauen,The building
+student,Teacher 1,Wave 1,7,6,Student project: liked best,Das zusammenstellen von Marty,Assembling Marty
+student,Teacher 1,Wave 1,7,3,Student project: liked best,Das wir Fußball gespielt haben mit den Martys und das wir bauen konnten aber auch das programmieren.,That we played football with the Martys and that we could build but also the programming
+student,Teacher 1,Wave 2,7,54,Student project: liked best,Programmieren,Programming
+student,Teacher 1,Wave 2,7,60,Student project: liked best,Das alles mit Marty,Everything with Marty
+student,Teacher 1,Wave 2,7,59,Student project: liked best,Das arbeiten mjt Marty,Working with Marty
+student,Teacher 1,Wave 2,7,51,Student project: liked best,Die Arbeit mit Marty,The work with Marty
+student,Teacher 1,Wave 2,7,50,Student project: liked best,das programmieren,the programming
+student,Teacher 1,Wave 2,7,49,Student project: liked best,"Programmieren, escaperoom und der parkour.","Programming, escape room and the parkour"
+student,Teacher 1,Wave 2,7,58,Student project: liked best,Marty ausprobieren,Trying out Marty
+student,Teacher 1,Wave 2,7,56,Student project: liked best,Fussball und pakur mit Marty,Football and parkour with Marty
+student,Teacher 1,Wave 2,7,61,Student project: liked best,Das programmieren,The programming
+student,Teacher 1,Wave 2,7,62,Student project: liked best,Das interagieren mit Robotern weil man das normaler weiße nicht macht. Außerdem fande ich das rein schnuppern in programmieren sehr gut.,Interacting with robots because you don't normally do that. Also I found the taster into programming very good.
+student,Teacher 1,Wave 2,7,53,Student project: liked best,"Das bekleben der Marty ,das Fußball","Decorating Marty with stickers, the football"
+student,Teacher 1,Wave 1,7,7,Student weekly: what did you like?,"Denn rap zu machen,",Making the rap
+student,Teacher 1,Wave 1,7,13,Student weekly: what did you like?,"Mit marty Sprechen,",Talking with Marty
+student,Teacher 1,Wave 1,7,4,Student weekly: what did you like?,Mit Marty sprechen,Talking with Marty
+student,Teacher 1,Wave 1,7,8,Student weekly: what did you like?,Programmieren,Programming
+student,Teacher 1,Wave 1,7,1,Student weekly: what did you like?,Marty reden,Talking to Marty
+student,Teacher 1,Wave 1,7,2,Student weekly: what did you like?,Das sprechen mit Marty und die Reime wo er gesagt hat,Talking with Marty and the rhymes he said
+student,Teacher 1,Wave 1,7,10,Student weekly: what did you like?,"Mit marty reden,",Talking with Marty
+student,Teacher 1,Wave 1,7,11,Student weekly: what did you like?,Programmieren,Programming
+student,Teacher 1,Wave 1,7,15,Student weekly: what did you like?,Marty nach einer Eselsbrücke fragen,Asking Marty for a mnemonic
+student,Teacher 1,Wave 1,7,12,Student weekly: what did you like?,Das sprechen mit dem Roboter,Talking with the robot
+student,Teacher 1,Wave 1,7,5,Student weekly: what did you like?,Mir hat gut gefallen das das wir das prokramieren gelernt haben und das wir so Eselsbrücken erstellt haben,I liked that we learned programming and that we created mnemonics
+student,Teacher 1,Wave 1,7,6,Student weekly: what did you like?,Mit Marty zu sprechen,Talking with Marty
+student,Teacher 1,Wave 1,7,3,Student weekly: what did you like?,"Das wir heute so viel programiert haben.
+Das wir viel ausprobieren konnten .",That we programmed so much today. That we could try out a lot
+student,Teacher 1,Wave 2,7,54,Student weekly: what did you like?,.,.
+student,Teacher 1,Wave 2,7,59,Student weekly: what did you like?,"Das abarbeiten mit Chat gbt
+Das Arbeiten mit Marty",Working through with ChatGPT. Working with Marty
+student,Teacher 1,Wave 2,7,50,Student weekly: what did you like?,Das Programmieren und die viele Praksis,The programming and the lots of practice
+student,Teacher 1,Wave 2,7,49,Student weekly: what did you like?,Programmieren,Programming
+student,Teacher 1,Wave 2,7,58,Student weekly: what did you like?,"Programieren, viel praxis","Programming, lots of practice"
+student,Teacher 1,Wave 2,7,61,Student weekly: what did you like?,Programieren,Programming
+student,Teacher 1,Wave 2,7,62,Student weekly: what did you like?,Das programmieren und einfach das letzte Mal was mit Marty machen,The programming and simply doing something with Marty for the last time
+student,Teacher 1,Wave 2,7,53,Student weekly: what did you like?,Mit meine Freunden zu arbeiten,Working with my friends
+student,Teacher 1,Wave 1,7,7,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,7,4,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,7,8,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 1,7,1,Student weekly: what was difficult?,Mehr bauen über andere Sachen reden,"Build more, talk about other things"
+student,Teacher 1,Wave 1,7,2,Student weekly: what was difficult?,Also es gab keine schwierigen Dinge,"Well, there were no difficult things"
+student,Teacher 1,Wave 1,7,10,Student weekly: what was difficult?,nix,nothing
+student,Teacher 1,Wave 1,7,11,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,7,15,Student weekly: what was difficult?,Theorie,Theory
+student,Teacher 1,Wave 1,7,12,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 1,7,5,Student weekly: what was difficult?,Nichts es war alles super,"Nothing, everything was great"
+student,Teacher 1,Wave 1,7,6,Student weekly: what was difficult?,nichts eigentlich,nothing actually
+student,Teacher 1,Wave 1,7,3,Student weekly: what was difficult?,Das Marty immer wieder was anderes gesagt hat oder abgebrochen hat sonst war alles gut,"That Marty kept saying something different or cut off, otherwise everything was good"
+student,Teacher 1,Wave 2,7,54,Student weekly: what was difficult?,Man konnte nicht mit Marty sprechen.,You couldn't talk with Marty
+student,Teacher 1,Wave 2,7,59,Student weekly: what was difficult?,Das wir nicht mit Marty reden konnten,That we couldn't talk with Marty
+student,Teacher 1,Wave 2,7,50,Student weekly: what was difficult?,war alles ok,everything was ok
+student,Teacher 1,Wave 2,7,49,Student weekly: what was difficult?,.,.
+student,Teacher 1,Wave 2,7,58,Student weekly: what was difficult?,X,X
+student,Teacher 1,Wave 2,7,56,Student weekly: what was difficult?,Die Gruppe,The group
+student,Teacher 1,Wave 2,7,61,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 1,Wave 2,7,62,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 1,Wave 2,7,53,Student weekly: what was difficult?,Das mein Team mir nicht richtig antwortet,That my team doesn't answer me properly
+student,Teacher 2,Wave 1,1,23,Student weekly: what did you like?,"Das bauen, und das wir endlich [name] kennenlernen konnten","The building, and that we could finally get to know [name]"
+student,Teacher 2,Wave 1,1,17,Student weekly: what did you like?,Dass zusammenbauen der Motoren mit den Plastik teilen,Assembling the motors with the plastic parts
+student,Teacher 2,Wave 1,1,26,Student weekly: what did you like?,War ein cooler Anfang in‘s Thema,Was a cool start into the topic
+student,Teacher 2,Wave 1,1,32,Student weekly: what did you like?,Nix,Nothing
+student,Teacher 2,Wave 1,1,24,Student weekly: what did you like?,"Zusammenarbeit, reden","Teamwork, talking"
+student,Teacher 2,Wave 1,1,29,Student weekly: what did you like?,Das bauen,The building
+student,Teacher 2,Wave 1,1,18,Student weekly: what did you like?,Das zusammen arbeiten und auspacken,Working together and unpacking
+student,Teacher 2,Wave 1,1,31,Student weekly: what did you like?,Die Roboter kennenzulernen,Getting to know the robots
+student,Teacher 2,Wave 1,1,27,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 2,Wave 1,1,30,Student weekly: what did you like?,Den Roboter zusammen zu bauen und die Umfragen,Building the robot together and the surveys
+student,Teacher 2,Wave 1,1,28,Student weekly: what did you like?,"Das wir in Gruppen zusammenarbeiten durften.
+Das wir was bauen durften",That we were allowed to work together in groups. That we were allowed to build something
+student,Teacher 2,Wave 1,1,20,Student weekly: what did you like?,Sehr vieles über Roboter zu wissen und viele kennengelernt zu haben,Knowing a lot about robots and having got to know many
+student,Teacher 2,Wave 1,1,19,Student weekly: what did you like?,der aufbau,the assembly
+student,Teacher 2,Wave 2,1,35,Student weekly: what did you like?,Das Marty tanzt.,That Marty dances
+student,Teacher 2,Wave 2,1,48,Student weekly: what did you like?,Das er getanzt hat und das Fußball spiel,That he danced and the football game
+student,Teacher 2,Wave 2,1,40,Student weekly: what did you like?,Das der Roboter getanzt hat und wir Fußball gespielt haben,That the robot danced and we played football
+student,Teacher 2,Wave 2,1,39,Student weekly: what did you like?,"Marty einen Namen geben 
+Marty kennenlernen",Giving Marty a name. Getting to know Marty
+student,Teacher 2,Wave 2,1,42,Student weekly: what did you like?,Das man auch bei den Roboter was ausprobieren konnte.,That you could also try something out with the robot
+student,Teacher 2,Wave 2,1,45,Student weekly: what did you like?,Der Roboter und wie er tanzt,The robot and how he dances
+student,Teacher 2,Wave 2,1,47,Student weekly: what did you like?,Der Roboter konnte tanzen und wir durften ihn mit stickern bekleben,The robot could dance and we were allowed to cover him with stickers
+student,Teacher 2,Wave 2,1,34,Student weekly: what did you like?,Personalisieren und Fußball mit den Robotern spielen,Personalising and playing football with the robots
+student,Teacher 2,Wave 2,1,36,Student weekly: what did you like?,"Ein Roboter steuern,mehr wissen über ki bekommen","Controlling a robot, getting more knowledge about AI"
+student,Teacher 2,Wave 2,1,38,Student weekly: what did you like?,Das farbprogramm / den Tanz,The colour program / the dance
+student,Teacher 2,Wave 2,1,46,Student weekly: what did you like?,Aufkleber und Fußballspiel,Stickers and football game
+student,Teacher 2,Wave 2,1,41,Student weekly: what did you like?,Das unser Marti die ganze Zeit umgefallen ist und weil e wie spiegeln war,That our Marty kept falling over and because it was like mirroring
+student,Teacher 2,Wave 1,1,23,Student weekly: what was difficult?,Die teameinteilung,The team division
+student,Teacher 2,Wave 1,1,17,Student weekly: what was difficult?,Ich hätte gerne weiter gebaut,I would have liked to keep building
+student,Teacher 2,Wave 1,1,26,Student weekly: what was difficult?,Wir haben bei der 2. Stunde schon keine schrauben mehr,We already ran out of screws in the 2nd lesson
+student,Teacher 2,Wave 1,1,32,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 1,1,29,Student weekly: what was difficult?,Fragebogen,Questionnaire
+student,Teacher 2,Wave 1,1,18,Student weekly: what was difficult?,Keine,
+student,Teacher 2,Wave 1,1,27,Student weekly: what was difficult?,"Nichts, alles war gut und einfach","Nothing, everything was good and easy"
+student,Teacher 2,Wave 1,1,31,Student weekly: what was difficult?,Nichts war alles gut,"Nothing, everything was good"
+student,Teacher 2,Wave 1,1,30,Student weekly: what was difficult?,Ich fand heute eigentlich nichts schwierig.,Actually I didn't find anything difficult today
+student,Teacher 2,Wave 1,1,28,Student weekly: what was difficult?,Ich finde alles gut,I think everything is good
+student,Teacher 2,Wave 1,1,19,Student weekly: what was difficult?,mehr arbeit,more work
+student,Teacher 2,Wave 2,1,35,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,1,48,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,1,40,Student weekly: what was difficult?,gar nix,nothing at all
+student,Teacher 2,Wave 2,1,39,Student weekly: what was difficult?,Nix!,Nothing!
+student,Teacher 2,Wave 2,1,42,Student weekly: what was difficult?,/,/
+student,Teacher 2,Wave 2,1,45,Student weekly: what was difficult?,Die Steuerung von Marty sonst nichts,"The control of Marty, otherwise nothing"
+student,Teacher 2,Wave 2,1,47,Student weekly: what was difficult?,Unser Roboter war kaputt weshalb manche sachen nicht funktioniert haben,"Our robot was broken, which is why some things didn't work"
+student,Teacher 2,Wave 2,1,34,Student weekly: what was difficult?,Nicht,Not
+student,Teacher 2,Wave 2,1,36,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,1,38,Student weekly: what was difficult?,Keine,
+student,Teacher 2,Wave 2,1,46,Student weekly: what was difficult?,nichts,nothing
+student,Teacher 2,Wave 2,1,41,Student weekly: what was difficult?,das der die ganze Zeit umgefallen it und sonst nicht mehr,that he kept falling over and nothing more
+student,Teacher 2,Wave 1,2,17,Student weekly: what did you like?,"Dass wir beim nächsten Bein angefangen haben
+Und dass wir fast fertig sind beim ersten bein",That we started on the next leg. And that we're almost finished with the first leg
+student,Teacher 2,Wave 1,2,29,Student weekly: what did you like?,Das bauen,The building
+student,Teacher 2,Wave 1,2,18,Student weekly: what did you like?,Das wir fertig wurde. Und das Arbeit,That we got finished. And the work
+student,Teacher 2,Wave 1,2,20,Student weekly: what did you like?,Alles war bestens,Everything was great
+student,Teacher 2,Wave 1,2,26,Student weekly: what did you like?,Am Roboter weiter bauen und über verschiedene KI‘s zu sprechen,Continuing to build the robot and talking about different AIs
+student,Teacher 2,Wave 1,2,28,Student weekly: what did you like?,"Das zusammen arbeiten
+Selbstständig",Working together. Independently
+student,Teacher 2,Wave 1,2,27,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 2,Wave 1,2,31,Student weekly: what did you like?,Das wir weiter bauen durften,That we were allowed to keep building
+student,Teacher 2,Wave 1,2,30,Student weekly: what did you like?,Das Bau und natürlich auch das theoretische Wissen,The building and of course also the theoretical knowledge
+student,Teacher 2,Wave 1,2,24,Student weekly: what did you like?,Das bauen von Marty,Building Marty
+student,Teacher 2,Wave 2,2,48,Student weekly: what did you like?,Elf Meter Turnier,Penalty shootout tournament
+student,Teacher 2,Wave 2,2,39,Student weekly: what did you like?,Elfmeter schiesen,Penalty shootout
+student,Teacher 2,Wave 2,2,35,Student weekly: what did you like?,Marty Elfmeter schiessen,Marty penalty shootout
+student,Teacher 2,Wave 2,2,41,Student weekly: what did you like?,"Fußball,KI","Football, AI"
+student,Teacher 2,Wave 2,2,36,Student weekly: what did you like?,"Elfmeter schiessen,über ki lernen","Penalty shootout, learning about AI"
+student,Teacher 2,Wave 2,2,45,Student weekly: what did you like?,Die Arbeitsblätter bearbeiten,Working on the worksheets
+student,Teacher 2,Wave 2,2,46,Student weekly: what did you like?,"Elfmeterschießen, Marty allgemein","Penalty shootout, Marty in general"
+student,Teacher 2,Wave 2,2,47,Student weekly: what did you like?,Mit Marty elfmeter schießen,Penalty shootout with Marty
+student,Teacher 2,Wave 2,2,44,Student weekly: what did you like?,Das ich auch mal den Robotter steuern durfte,That I was also allowed to control the robot
+student,Teacher 2,Wave 1,2,17,Student weekly: what was difficult?,keine,none
+student,Teacher 2,Wave 1,2,29,Student weekly: what was difficult?,Kabelsalat,Cable clutter
+student,Teacher 2,Wave 1,2,18,Student weekly: what was difficult?,War nicht schwer,Wasn't hard
+student,Teacher 2,Wave 1,2,26,Student weekly: what was difficult?,Die Arbeitsblätter waren n bissl langweilig,The worksheets were a bit boring
+student,Teacher 2,Wave 1,2,28,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,2,27,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,2,31,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,2,30,Student weekly: what was difficult?,Ich finde das theoretische Wissen etwas schwierig aber es ging,I find the theoretical knowledge a bit difficult but it was ok
+student,Teacher 2,Wave 1,2,24,Student weekly: what was difficult?,Diese Stunde wo man zuhören musste für 50 min das gute war das man paar aufgaben hatte,This lesson where you had to listen for 50 min; the good thing was that you had a few tasks
+student,Teacher 2,Wave 2,2,39,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,2,35,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,2,36,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,2,45,Student weekly: what was difficult?,Mit Marty spielen,Playing with Marty
+student,Teacher 2,Wave 2,2,46,Student weekly: what was difficult?,keine,none
+student,Teacher 2,Wave 2,2,47,Student weekly: what was difficult?,Die Arbeitsblätter,The worksheets
+student,Teacher 2,Wave 2,2,44,Student weekly: what was difficult?,Ich hätte mich gerne auch mal mit meinem I pad verbunden,I would have liked to connect with my iPad too
+student,Teacher 2,Wave 1,3,17,Student weekly: what did you like?,"Dass wir die Beine fertig haben.
+und den Rest auch fast",That we finished the legs. And almost the rest too
+student,Teacher 2,Wave 1,3,23,Student weekly: what did you like?,Das wir fast mit dem Roboter fertig wurden,That we were almost finished with the robot
+student,Teacher 2,Wave 1,3,31,Student weekly: what did you like?,Das wir Hilfe bekommen haben,That we got help
+student,Teacher 2,Wave 1,3,28,Student weekly: what did you like?,Das wie viel Hilfe hatten,How much help we had
+student,Teacher 2,Wave 1,3,18,Student weekly: what did you like?,Das wir fertig wurden und Spaß hat es gemacht,That we got finished and it was fun
+student,Teacher 2,Wave 1,3,27,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 2,Wave 1,3,29,Student weekly: what did you like?,"Das wir fertig sind 
+Sticker kleben",That we are finished. Sticking stickers
+student,Teacher 2,Wave 1,3,26,Student weekly: what did you like?,Das wir die Beine fertig bekommen haben und das wir besonders schnell ware,That we got the legs finished and that we were especially fast
+student,Teacher 2,Wave 1,3,25,Student weekly: what did you like?,Wenn ich hab den marty gebaut,When I built Marty
+student,Teacher 2,Wave 1,3,19,Student weekly: what did you like?,"Zusammenarbeit, Produktivität","Teamwork, productivity"
+student,Teacher 2,Wave 1,3,30,Student weekly: what did you like?,Mir gefiel das Bauen.,I liked the building
+student,Teacher 2,Wave 2,3,40,Student weekly: what did you like?,Prakour,Parkour
+student,Teacher 2,Wave 2,3,36,Student weekly: what did you like?,"Pakour bauen,dann auch testen","Building the parkour, then also testing"
+student,Teacher 2,Wave 2,3,39,Student weekly: what did you like?,Eine Parkuhr machen,Making a parkour
+student,Teacher 2,Wave 2,3,47,Student weekly: what did you like?,Der Marathon mit Marty,The marathon with Marty
+student,Teacher 2,Wave 2,3,38,Student weekly: what did you like?,Alles,Everything
+student,Teacher 2,Wave 2,3,46,Student weekly: what did you like?,Parkour,Parkour
+student,Teacher 2,Wave 2,3,34,Student weekly: what did you like?,/,/
+student,Teacher 2,Wave 2,3,44,Student weekly: what did you like?,Das jeder steuern durfte,That everyone was allowed to control
+student,Teacher 2,Wave 2,3,45,Student weekly: what did you like?,Den Parkuhr,The parkour
+student,Teacher 2,Wave 1,3,17,Student weekly: what was difficult?,keine,none
+student,Teacher 2,Wave 1,3,31,Student weekly: what was difficult?,Zu bauen,Building
+student,Teacher 2,Wave 1,3,28,Student weekly: what was difficult?,Das zusammen bauen,Building together
+student,Teacher 2,Wave 1,3,18,Student weekly: what was difficult?,"Es fehlt immer um 
+Er kann nicht laufen",It always falls over. He can't walk
+student,Teacher 2,Wave 1,3,27,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,3,29,Student weekly: what was difficult?,"Er fällt die ganze Zeit um
+Er lauft nicht",He keeps falling over. He doesn't walk
+student,Teacher 2,Wave 1,3,26,Student weekly: what was difficult?,Das ich das Bein falsch rum montiert hab,That I mounted the leg the wrong way round
+student,Teacher 2,Wave 1,3,20,Student weekly: what was difficult?,Ich wollte im Team ein bisschen mehr zugehört werden und die Lehrerin ein bisschen netter,I wanted to be listened to a bit more in the team and the teacher to be a bit nicer
+student,Teacher 2,Wave 1,3,25,Student weekly: what was difficult?,Marty gebaut,Built Marty
+student,Teacher 2,Wave 1,3,30,Student weekly: what was difficult?,Eigentlich hab ich nicht gegen diese Stunde zusagen. Ich fand sie gut und unterhaltsam.,Actually I have nothing against this lesson. I found it good and entertaining
+student,Teacher 2,Wave 2,3,40,Student weekly: what was difficult?,Die Schiris von Tisch eins,The referees of table one
+student,Teacher 2,Wave 2,3,36,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,3,39,Student weekly: what was difficult?,Tisch 1,Table 1
+student,Teacher 2,Wave 2,3,47,Student weekly: what was difficult?,Ich fande es schwierig Marty zu steuern,I found it difficult to control Marty
+student,Teacher 2,Wave 2,3,38,Student weekly: what was difficult?,Der 1.Parkour,The 1st parkour
+student,Teacher 2,Wave 2,3,46,Student weekly: what was difficult?,nichts,nothing
+student,Teacher 2,Wave 2,3,34,Student weekly: what was difficult?,/,/
+student,Teacher 2,Wave 2,3,44,Student weekly: what was difficult?,das [name] immer der Scheff sein möchte,that [name] always wants to be the boss
+student,Teacher 2,Wave 2,3,45,Student weekly: what was difficult?,Der Parkuhr von Gruppe 1,The parkour of group 1
+student,Teacher 2,Wave 1,4,17,Student weekly: what did you like?,alles,everything
+student,Teacher 2,Wave 1,4,23,Student weekly: what did you like?,Das wir fast mit denn Marty Roboter fertig sind,That we are almost finished with the Marty robot
+student,Teacher 2,Wave 1,4,31,Student weekly: what did you like?,Das wir mit dem Roboter weiter gekommen sind,That we got further with the robot
+student,Teacher 2,Wave 1,4,24,Student weekly: what did you like?,Mit marty zu spielen,Playing with Marty
+student,Teacher 2,Wave 1,4,26,Student weekly: what did you like?,Wir sind fertig geworden. Unser Marty heisst Martin,We got finished. Our Marty is called Martin
+student,Teacher 2,Wave 1,4,29,Student weekly: what did you like?,Laufen  das er funktioniert,"Walking, that he works"
+student,Teacher 2,Wave 1,4,18,Student weekly: what did you like?,Das wir richtig fertig wurden und das er nicht mehr umkippt,That we got properly finished and that he no longer falls over
+student,Teacher 2,Wave 1,4,28,Student weekly: what did you like?,"Das wir fast fertig waren 
+Das alleine arbeiten",That we were almost finished. Working alone
+student,Teacher 2,Wave 1,4,25,Student weekly: what did you like?,Marty Fuße armer,"Marty's feet, arms"
+student,Teacher 2,Wave 1,4,30,Student weekly: what did you like?,Mir gefiel das ich Marty zu Ende bauen durfte und mir gefiel auch das kalibrieren,I liked that I was allowed to finish building Marty and I also liked the calibrating
+student,Teacher 2,Wave 1,4,27,Student weekly: what did you like?,Marty bauen,Building Marty
+student,Teacher 2,Wave 1,4,19,Student weekly: what did you like?,"Zusammenarbeit, Produktivität.","Teamwork, productivity"
+student,Teacher 2,Wave 1,4,21,Student weekly: what did you like?,Das wir wir fertig sind und das wir gebaut haben,That we are finished and that we built
+student,Teacher 2,Wave 1,4,20,Student weekly: what did you like?,Etwas über AI zu wissen,Knowing something about AI
+student,Teacher 2,Wave 2,4,34,Student weekly: what did you like?,/,/
+student,Teacher 2,Wave 2,4,35,Student weekly: what did you like?,"Das marty sein bein wieder hat, das wir wieder was cooles gemacht haben","That Marty has his leg again, that we did something cool again"
+student,Teacher 2,Wave 2,4,42,Student weekly: what did you like?,/,/
+student,Teacher 2,Wave 2,4,47,Student weekly: what did you like?,Der Pakour und die Aufgabe zu der Marty erstmal hinlaufen musste,The parkour and the task to which Marty first had to run
+student,Teacher 2,Wave 2,4,45,Student weekly: what did you like?,Die zusammen Arbeit,Working together
+student,Teacher 2,Wave 2,4,40,Student weekly: what did you like?,Das escape spiel,The escape game
+student,Teacher 2,Wave 2,4,46,Student weekly: what did you like?,Escape Room,Escape room
+student,Teacher 2,Wave 2,4,44,Student weekly: what did you like?,Das kch mich mit Marti verbinden konnte. Das Spiel mit Marty,That I could connect with Marty. The game with Marty
+student,Teacher 2,Wave 2,4,41,Student weekly: what did you like?,Das Escape game,The escape game
+student,Teacher 2,Wave 1,4,17,Student weekly: what was difficult?,nix,nothing
+student,Teacher 2,Wave 1,4,31,Student weekly: what was difficult?,Das wir immernoch nicht fertig geworden sind,That we still haven't finished
+student,Teacher 2,Wave 1,4,26,Student weekly: what was difficult?,Er funktioniert nicht und fällt die ganze Zeit um. Das Gelenk ist irgendwie kaputt oder so. :(,He doesn't work and keeps falling over. The joint is somehow broken or something. :(
+student,Teacher 2,Wave 1,4,29,Student weekly: what was difficult?,[name] hat genervt,[name] was annoying
+student,Teacher 2,Wave 1,4,18,Student weekly: what was difficult?,Eigentlich nichts,Actually nothing
+student,Teacher 2,Wave 1,4,28,Student weekly: what was difficult?,Das man machmal falsche Dinge zusammen gebaut hat,That sometimes wrong things were assembled
+student,Teacher 2,Wave 1,4,25,Student weekly: what was difficult?,Motor bauen,Building the motor
+student,Teacher 2,Wave 1,4,30,Student weekly: what was difficult?,Das Kalibrieren war etwas schwer aber es hat spaß gemacht,Calibrating was a bit hard but it was fun
+student,Teacher 2,Wave 1,4,27,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,4,21,Student weekly: what was difficult?,nicht so viel reden,not so much talking
+student,Teacher 2,Wave 1,4,20,Student weekly: what was difficult?,"Ich nichts, Die Frau [name] beim Laptop hat mich angebrüllt, weil ich den rausgenommen hatte (hatte ich schon mit Frau [name] abgesprochen ihn zu nehmen) dann dass ich warten und ich wollte warten aber sie war nicht da. Das LadeKabel zusammen machen war ein bisschen besser beim Laptop","Nothing for me. Mrs [name] at the laptop yelled at me because I had taken it out (I had already agreed with Mrs [name] to take it), then that I had to wait and I wanted to wait but she wasn't there. Putting the charging cable together was a bit better on the laptop"
+student,Teacher 2,Wave 2,4,34,Student weekly: what was difficult?,/,/
+student,Teacher 2,Wave 2,4,35,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,4,42,Student weekly: what was difficult?,/,/
+student,Teacher 2,Wave 2,4,47,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,4,45,Student weekly: what was difficult?,Ungenau Angaben für die Aufgaben,Imprecise information for the tasks
+student,Teacher 2,Wave 2,4,40,Student weekly: what was difficult?,Gar nix,Nothing at all
+student,Teacher 2,Wave 2,4,46,Student weekly: what was difficult?,nichts,nothing
+student,Teacher 2,Wave 2,4,44,Student weekly: what was difficult?,Die informationen über ki,The information about AI
+student,Teacher 2,Wave 1,5,17,Student weekly: what did you like?,Das Programmieren,The programming
+student,Teacher 2,Wave 1,5,31,Student weekly: what did you like?,Die sensoren,The sensors
+student,Teacher 2,Wave 1,5,28,Student weekly: what did you like?,Das ausprobieren,The trying out
+student,Teacher 2,Wave 1,5,26,Student weekly: what did you like?,Weiss nicht,Don't know
+student,Teacher 2,Wave 1,5,20,Student weekly: what did you like?,Alles war OK,Everything was OK
+student,Teacher 2,Wave 1,5,25,Student weekly: what did you like?,ween ich hab marty bewegt,when I moved Marty
+student,Teacher 2,Wave 1,5,27,Student weekly: what did you like?,Marty Programmieren,Programming Marty
+student,Teacher 2,Wave 1,5,18,Student weekly: what did you like?,Das Programmieren,The programming
+student,Teacher 2,Wave 2,5,35,Student weekly: what did you like?,Das mit der eigenen choreografie,The thing with our own choreography
+student,Teacher 2,Wave 2,5,40,Student weekly: what did you like?,Die Martys wurden benutzt.,The Martys were used
+student,Teacher 2,Wave 2,5,38,Student weekly: what did you like?,Alles,Everything
+student,Teacher 2,Wave 2,5,45,Student weekly: what did you like?,Das wir heute mit dem programmieren angefangen haben,That we started programming today
+student,Teacher 2,Wave 2,5,39,Student weekly: what did you like?,Marty tanzen lassen,Making Marty dance
+student,Teacher 2,Wave 2,5,47,Student weekly: what did you like?,Das Marty auf Hindernisse reagiert und das wir für marty eigene Kommandos einstellen durften,That Marty reacts to obstacles and that we were allowed to set our own commands for Marty
+student,Teacher 2,Wave 2,5,46,Student weekly: what did you like?,Programmieren und Sensoren,Programming and sensors
+student,Teacher 2,Wave 2,5,36,Student weekly: what did you like?,"Programmieren,austesten","Programming, testing out"
+student,Teacher 2,Wave 2,5,44,Student weekly: what did you like?,Die Choreokrafie das Steuern,"The choreography, the controlling"
+student,Teacher 2,Wave 1,5,17,Student weekly: what was difficult?,nix,nothing
+student,Teacher 2,Wave 1,5,31,Student weekly: what was difficult?,Ich durfte nichts machen,I wasn't allowed to do anything
+student,Teacher 2,Wave 1,5,28,Student weekly: what was difficult?,Das zusammen arbeiten,Working together
+student,Teacher 2,Wave 1,5,26,Student weekly: what was difficult?,Funktioniert immer noch nicht,Still doesn't work
+student,Teacher 2,Wave 1,5,25,Student weekly: what was difficult?,Den marty zu bauen und lehrehrin zuhoren,Building Marty and listening to the teacher
+student,Teacher 2,Wave 1,5,27,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,5,18,Student weekly: what was difficult?,Gar nichts,Nothing at all
+student,Teacher 2,Wave 2,5,35,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,5,40,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,5,38,Student weekly: what was difficult?,Eigentloch nichts,Actually nothing
+student,Teacher 2,Wave 2,5,45,Student weekly: what was difficult?,Bessere Erklärung von den Dingen,Better explanation of the things
+student,Teacher 2,Wave 2,5,39,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,5,47,Student weekly: what was difficult?,[name],[name]
+student,Teacher 2,Wave 2,5,46,Student weekly: what was difficult?,nichts,nothing
+student,Teacher 2,Wave 2,5,36,Student weekly: what was difficult?,/,/
+student,Teacher 2,Wave 1,6,31,Student weekly: what did you like?,Das wir kurz mit Marty sprechen durften und programmieren konnten,That we were allowed to briefly talk with Marty and could program
+student,Teacher 2,Wave 1,6,28,Student weekly: what did you like?,Das Marty sprechen konnte,That Marty could talk
+student,Teacher 2,Wave 1,6,25,Student weekly: what did you like?,Wenn ich hab laptop benutz,When I used the laptop
+student,Teacher 2,Wave 1,6,30,Student weekly: what did you like?,Das programmieren und die Erklärung wie man Codes erstellen,The programming and the explanation of how to create codes
+student,Teacher 2,Wave 1,6,17,Student weekly: what did you like?,alles,everything
+student,Teacher 2,Wave 1,6,20,Student weekly: what did you like?,"Das Programmieren war toll, mit dem Laptop programmieren, Software usw.","The programming was great, programming with the laptop, software etc."
+student,Teacher 2,Wave 1,6,27,Student weekly: what did you like?,Marty programmieren,Programming Marty
+student,Teacher 2,Wave 1,6,26,Student weekly: what did you like?,Coden mit CC+,Coding with CC+
+student,Teacher 2,Wave 2,6,38,Student weekly: what did you like?,Alles,Everything
+student,Teacher 2,Wave 2,6,39,Student weekly: what did you like?,Ki arbeitet,Working with AI
+student,Teacher 2,Wave 2,6,35,Student weekly: what did you like?,Das wir am ende mit chatgbt gearbeitet haben,That we worked with ChatGPT at the end
+student,Teacher 2,Wave 2,6,46,Student weekly: what did you like?,"Programmieren, LLM","Programming, LLM"
+student,Teacher 2,Wave 2,6,40,Student weekly: what did you like?,dass wir programmiert haben,that we programmed
+student,Teacher 2,Wave 2,6,34,Student weekly: what did you like?,Mit KI schreiben,Writing with AI
+student,Teacher 2,Wave 2,6,44,Student weekly: what did you like?,Das gespräch. mit der KI,The conversation with the AI
+student,Teacher 2,Wave 2,6,45,Student weekly: what did you like?,Das wir Marty programmieren konnten und das wir aufgeklärt wurden,That we could program Marty and that we were educated
+student,Teacher 2,Wave 2,6,47,Student weekly: what did you like?,Das mit den Computern und dem eingeben,The thing with the computers and the entering
+student,Teacher 2,Wave 2,6,41,Student weekly: what did you like?,Proddamieren und sprechen,Programming and talking
+student,Teacher 2,Wave 2,6,36,Student weekly: what did you like?,Alles,Everything
+student,Teacher 2,Wave 1,6,31,Student weekly: what was difficult?,Das unsere Gruppe sich nicht versteht,That our group doesn't get along
+student,Teacher 2,Wave 1,6,28,Student weekly: what was difficult?,Das jeder was anderes machen wollte,That everyone wanted to do something different
+student,Teacher 2,Wave 1,6,30,Student weekly: what was difficult?,Das programmieren war etwas schwierig aber es ging,Programming was a bit difficult but it was ok
+student,Teacher 2,Wave 1,6,17,Student weekly: what was difficult?,nix,nothing
+student,Teacher 2,Wave 1,6,20,Student weekly: what was difficult?,"Schade, dass das am Ende nicht funktioniert hat",Too bad that it didn't work at the end
+student,Teacher 2,Wave 1,6,27,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,6,26,Student weekly: what was difficult?,Das wir nicht mit Pithon gecodet haben,That we didn't code with Python
+student,Teacher 2,Wave 2,6,38,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,6,39,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,6,35,Student weekly: what was difficult?,Keine,
+student,Teacher 2,Wave 2,6,46,Student weekly: what was difficult?,nichts,nothing
+student,Teacher 2,Wave 2,6,40,Student weekly: what was difficult?,gar nix,nothing at all
+student,Teacher 2,Wave 2,6,34,Student weekly: what was difficult?,Es hatte nicht jeder was zu tun,Not everyone had something to do
+student,Teacher 2,Wave 2,6,45,Student weekly: what was difficult?,Das die Webseite nicht funktioniert hat,That the website didn't work
+student,Teacher 2,Wave 2,6,47,Student weekly: what was difficult?,Das man nicht mehrere Martys hatte um es auszuprobieren,That we didn't have several Martys to try it out
+student,Teacher 2,Wave 2,6,36,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,7,32,Student LLM interaction: disliked,Nix,Nothing
+student,Teacher 2,Wave 1,7,28,Student LLM interaction: disliked,Es gab nichts,There was nothing
+student,Teacher 2,Wave 1,7,31,Student LLM interaction: disliked,Das marty uns Sachen gefragt hat,That Marty asked us things
+student,Teacher 2,Wave 1,7,24,Student LLM interaction: disliked,Das er keine Zeit mehr hatten,That he had no time left
+student,Teacher 2,Wave 1,7,23,Student LLM interaction: disliked,Das Marty gut erklärt hat aber er jedes Mal eine andere Meinung gab die immer anderes waren,"That Marty explained well, but he gave a different opinion each time, which was always different"
+student,Teacher 2,Wave 1,7,25,Student LLM interaction: disliked,Kein antworte,No answer
+student,Teacher 2,Wave 1,7,26,Student LLM interaction: disliked,Das er die ganze Zeit gesagt hat dass wir die Aufgaben erledigen müssen und nicht er,That he kept saying that we have to do the tasks and not him
+student,Teacher 2,Wave 1,7,27,Student LLM interaction: disliked,"Alles war gut, also nichts","Everything was good, so nothing"
+student,Teacher 2,Wave 1,7,30,Student LLM interaction: disliked,Es hat etwas zu lange gebraucht bis es geladen hat aber später war es wieder normal,"It took a bit too long to load, but later it was normal again"
+student,Teacher 2,Wave 1,7,20,Student LLM interaction: disliked,Er wollte unbedingt die Unterhaltung schließen,He really wanted to end the conversation
+student,Teacher 2,Wave 2,7,38,Student LLM interaction: disliked,Nichts,Nothing
+student,Teacher 2,Wave 2,7,35,Student LLM interaction: disliked,Er hat nicht geredet,He didn't talk
+student,Teacher 2,Wave 2,7,47,Student LLM interaction: disliked,Es hat nicht funktioniert,It didn't work
+student,Teacher 2,Wave 2,7,39,Student LLM interaction: disliked,Nix,Nothing
+student,Teacher 2,Wave 2,7,48,Student LLM interaction: disliked,Das es nicht funktioniert hat,That it didn't work
+student,Teacher 2,Wave 2,7,40,Student LLM interaction: disliked,nichts,nothing
+student,Teacher 2,Wave 2,7,36,Student LLM interaction: disliked,Nichts,Nothing
+student,Teacher 2,Wave 2,7,45,Student LLM interaction: disliked,Das wir das sprach Modul von Marty nicht benutzen konnten,That we couldn't use Marty's speech module
+student,Teacher 2,Wave 2,7,34,Student LLM interaction: disliked,—,—
+student,Teacher 2,Wave 2,7,46,Student LLM interaction: disliked,Weiter,Next
+student,Teacher 2,Wave 1,7,32,Student LLM interaction: liked,Nix,Nothing
+student,Teacher 2,Wave 1,7,28,Student LLM interaction: liked,Das er auf unsere Fragen antworten konnte,That he could answer our questions
+student,Teacher 2,Wave 1,7,31,Student LLM interaction: liked,Das Marty uns geholfen hat mit der Eselsbrücke,That Marty helped us with the mnemonic
+student,Teacher 2,Wave 1,7,24,Student LLM interaction: liked,Eine Geschichte erstellen mit Marty,Creating a story with Marty
+student,Teacher 2,Wave 1,7,23,Student LLM interaction: liked,Das Marty gut verständlich erklärt,That Marty explains clearly
+student,Teacher 2,Wave 1,7,25,Student LLM interaction: liked,Kein antworte,No answer
+student,Teacher 2,Wave 1,7,26,Student LLM interaction: liked,Das er die ganze Zeit gesagt hat dass er keine zeit mehr hat war lustig,That he kept saying he had no time left was funny
+student,Teacher 2,Wave 1,7,27,Student LLM interaction: liked,Als wir die Eselsbrücke erstellt haben,When we created the mnemonic
+student,Teacher 2,Wave 1,7,30,Student LLM interaction: liked,Das Marty jetzt detailliert auf uns eingeht aber auch uns unterbewusst mitteilt wenn wir vom Thema abweichen,That Marty now responds to us in detail but also subconsciously lets us know when we stray from the topic
+student,Teacher 2,Wave 1,7,20,Student LLM interaction: liked,Das Marty immer alle Gruppen-mitglieder erwähnte,That Marty always mentioned all group members
+student,Teacher 2,Wave 2,7,38,Student LLM interaction: liked,Er hat mir ausführliche Antworten gegeben,He gave me detailed answers
+student,Teacher 2,Wave 2,7,47,Student LLM interaction: liked,Es hat nicht funktioniert,It didn't work
+student,Teacher 2,Wave 2,7,39,Student LLM interaction: liked,Nix,Nothing
+student,Teacher 2,Wave 2,7,48,Student LLM interaction: liked,Keine Ahnung hat nicht funktioniert,"No idea, it didn't work"
+student,Teacher 2,Wave 2,7,40,Student LLM interaction: liked,Dass Marty uns beim Lernen geholfen hat.,That Marty helped us learn
+student,Teacher 2,Wave 2,7,36,Student LLM interaction: liked,Nichts,Nothing
+student,Teacher 2,Wave 2,7,45,Student LLM interaction: liked,.,.
+student,Teacher 2,Wave 2,7,34,Student LLM interaction: liked,Mit KI schreiben,Writing with AI
+student,Teacher 2,Wave 2,7,46,Student LLM interaction: liked,Weiter,Next
+student,Teacher 2,Wave 1,7,32,Student project: didn't like,Des ganze moderne glump,All the modern junk
+student,Teacher 2,Wave 1,7,28,Student project: didn't like,"Das zusammen abreiten 
+Und das es mit dem programmieren etwas schwer war",Working together. And that the programming was a bit hard
+student,Teacher 2,Wave 1,7,31,Student project: didn't like,Unsere Gruppe hat sich nicht verstanden,Our group didn't get along
+student,Teacher 2,Wave 1,7,29,Student project: didn't like,Das kabelmanagemant,The cable management
+student,Teacher 2,Wave 1,7,23,Student project: didn't like,Das unser Marty bisschen kaputt war Sodas er immer als er laufen musste umgefallen ist,That our Marty was a bit broken so that he always fell over when he had to walk
+student,Teacher 2,Wave 1,7,25,Student project: didn't like,Wenn wir haben etwas gelesen oder ween wir mussten die QR Code bearbeiten,When we read something or when we had to work on the QR code
+student,Teacher 2,Wave 1,7,26,Student project: didn't like,Marty bauen (weil er am Schluss nicht funktioniert hat),Building Marty (because he didn't work at the end)
+student,Teacher 2,Wave 1,7,27,Student project: didn't like,"Alles war perfekt. Hätte nur gerne mit Freunden gearbeitet, aber meine Gruppe war auch gut.","Everything was perfect. Would only have liked to work with friends, but my group was also good."
+student,Teacher 2,Wave 1,7,30,Student project: didn't like,Eigentlich fande ich alles ziemlich spannend,Actually I found everything quite exciting
+student,Teacher 2,Wave 1,7,20,Student project: didn't like,"Naja manche Lehrer (Lernbegleiter der ASW) waren nicht unbedingt immer gut gelaunt oder nett, am meisten hat die Fr. R. gestört. Die Professoren [name] und [name] sowie die Mutter von [name] waren sehr nett. Auch die Frau. K. Von der ASW war nett.","Well, some teachers (learning guides of the ASW) were not necessarily always in a good mood or nice; Fr. R. disturbed the most. The professors [name] and [name] as well as [name]'s mother were very nice. Also Mrs K. from the ASW was nice."
+student,Teacher 2,Wave 2,7,38,Student project: didn't like,Das Marty manchmal plötzlich nicht funktionierte,That Marty sometimes suddenly didn't work
+student,Teacher 2,Wave 2,7,35,Student project: didn't like,Nichts,Nothing
+student,Teacher 2,Wave 2,7,47,Student project: didn't like,Die Gruppierungen,The groupings
+student,Teacher 2,Wave 2,7,39,Student project: didn't like,Nix,Nothing
+student,Teacher 2,Wave 2,7,48,Student project: didn't like,Nix,Nothing
+student,Teacher 2,Wave 2,7,40,Student project: didn't like,Die Gruppenaufteilung,The group allocation
+student,Teacher 2,Wave 2,7,36,Student project: didn't like,Keine Gruppen nach Wahl und ab und zu keine Arbeit,No groups by choice and occasionally no work
+student,Teacher 2,Wave 2,7,45,Student project: didn't like,Das meinchmal die technischen Sachen nicht funktioniert haben,That sometimes the technical things didn't work
+student,Teacher 2,Wave 2,7,34,Student project: didn't like,Die Gruppen und es hatte ich immer jeder was zu tun,The groups and not everyone always had something to do
+student,Teacher 2,Wave 2,7,44,Student project: didn't like,Das Lernen über die Ki die technischen propleme,"Learning about the AI, the technical problems"
+student,Teacher 2,Wave 2,7,46,Student project: didn't like,"Technischen fehler, dass wir mit Marty nicht sprechen konnten","Technical errors, that we couldn't talk with Marty"
+student,Teacher 2,Wave 2,7,43,Student project: didn't like,Das die meisten Programme von Marty nich funktioniert haben,That most of Marty's programs didn't work
+student,Teacher 2,Wave 1,7,32,Student project: liked best,Mit dem Laptop schaffe,Working with the laptop
+student,Teacher 2,Wave 1,7,28,Student project: liked best,Das man mit Roboter was zu tun hatte,That you had something to do with the robot
+student,Teacher 2,Wave 1,7,31,Student project: liked best,Das wir mit Marty reden durften und lernen durften,That we were allowed to talk with Marty and learn
+student,Teacher 2,Wave 1,7,29,Student project: liked best,Das bauen,The building
+student,Teacher 2,Wave 1,7,24,Student project: liked best,Das bauen Marty und programmieren,Building Marty and programming
+student,Teacher 2,Wave 1,7,23,Student project: liked best,Das wir unser Marty zu Ende gebaut haben und wir dann mit programmieren anfangen konnten,That we finished building our Marty and could then start programming
+student,Teacher 2,Wave 1,7,25,Student project: liked best,Wenn ich hab Laptop benutzt,When I used the laptop
+student,Teacher 2,Wave 1,7,26,Student project: liked best,Die arbeit am Laptop,The work on the laptop
+student,Teacher 2,Wave 1,7,27,Student project: liked best,"Marty bauen, programmieren, und sprechen","Building Marty, programming, and talking"
+student,Teacher 2,Wave 1,7,30,Student project: liked best,Die Sachen mit der Code Sprache C++,The things with the code language C++
+student,Teacher 2,Wave 1,7,20,Student project: liked best,"Das Programmieren von Marty, aber auch das Bauen war nicht schlecht","Programming Marty, but also the building wasn't bad"
+student,Teacher 2,Wave 2,7,38,Student project: liked best,Wo wir mit Marty Fußballspielen konnten,When we could play football with Marty
+student,Teacher 2,Wave 2,7,35,Student project: liked best,"Marty, die ganzen informationen die wir gesammelt haben, das [name] so lieb war","Marty, all the information we collected, that [name] was so nice"
+student,Teacher 2,Wave 2,7,47,Student project: liked best,Das programmieren,The programming
+student,Teacher 2,Wave 2,7,39,Student project: liked best,Marty arbeitetn,Working with Marty
+student,Teacher 2,Wave 2,7,48,Student project: liked best,Fußballspiel und das programmieren,Football game and the programming
+student,Teacher 2,Wave 2,7,40,Student project: liked best,Dass wir zusammen programmiert haben und mit Marty gearbeitet haben,That we programmed together and worked with Marty
+student,Teacher 2,Wave 2,7,36,Student project: liked best,Mit Marty arbeiten,Working with Marty
+student,Teacher 2,Wave 2,7,45,Student project: liked best,Die spiele,The games
+student,Teacher 2,Wave 2,7,34,Student project: liked best,Den Pakur für Marty zu bauen,Building the parkour for Marty
+student,Teacher 2,Wave 2,7,44,Student project: liked best,Das spielen mit Marty,Playing with Marty
+student,Teacher 2,Wave 2,7,46,Student project: liked best,Marty allgemein,Marty in general
+student,Teacher 2,Wave 2,7,43,Student project: liked best,Die kleinen Spiele mit Marty waren immer mal wieder Witzig und haben Spaß gemacht,The little games with Marty were funny now and then and were fun
+student,Teacher 2,Wave 1,7,32,Student weekly: what did you like?,Mit dem Laptop arbeiten und das wir fertig sind mit dem Projekt,Working with the laptop and that we are finished with the project
+student,Teacher 2,Wave 1,7,28,Student weekly: what did you like?,Das er mit uns reden konnte,That he could talk with us
+student,Teacher 2,Wave 1,7,31,Student weekly: what did you like?,Das wir erfahren haben warum man nicht den Namen an Chat GPT verraten sollen,That we learned why you shouldn't reveal your name to ChatGPT
+student,Teacher 2,Wave 1,7,24,Student weekly: what did you like?,"Sprechen mit Marty, das wir ein Laptop benutzen konnten","Talking with Marty, that we could use a laptop"
+student,Teacher 2,Wave 1,7,23,Student weekly: what did you like?,Das es zu Ende ist weil der Marty mir auf die Nerven ging weil er bisschen kaputt war,That it's over because Marty got on my nerves because he was a bit broken
+student,Teacher 2,Wave 1,7,25,Student weekly: what did you like?,Wenn wir haben mit marty gesprochen und wenn er hat uns erklärt,When we talked with Marty and when he explained to us
+student,Teacher 2,Wave 1,7,26,Student weekly: what did you like?,Am Laptop arbeiten,Working on the laptop
+student,Teacher 2,Wave 1,7,27,Student weekly: what did you like?,Mit Marty sprechen und eine Eselsbrücke erstellen,Talking with Marty and creating a mnemonic
+student,Teacher 2,Wave 1,7,30,Student weekly: what did you like?,Das reden mit Marty und in auch richtig einzustellen,Talking with Marty and also setting him up correctly
+student,Teacher 2,Wave 1,7,20,Student weekly: what did you like?,"Dieses Mal alles, es war schön zu programmieren","This time everything, it was nice to program"
+student,Teacher 2,Wave 2,7,38,Student weekly: what did you like?,Alles,Everything
+student,Teacher 2,Wave 2,7,35,Student weekly: what did you like?,Mit chatgpt zu arbeiten,Working with ChatGPT
+student,Teacher 2,Wave 2,7,47,Student weekly: what did you like?,Die technischen Probleme,The technical problems
+student,Teacher 2,Wave 2,7,39,Student weekly: what did you like?,Marty reden,Talking to Marty
+student,Teacher 2,Wave 2,7,48,Student weekly: what did you like?,Programmieren und die Eselsbrücke,Programming and the mnemonic
+student,Teacher 2,Wave 2,7,40,Student weekly: what did you like?,"Programmieren, mit Marty arbeiten","Programming, working with Marty"
+student,Teacher 2,Wave 2,7,36,Student weekly: what did you like?,"Programmieren,Mit Ki Eselbrücken erstellen","Programming, creating mnemonics with AI"
+student,Teacher 2,Wave 2,7,45,Student weekly: what did you like?,Das wir mit KI arbeiten konnten,That we could work with AI
+student,Teacher 2,Wave 2,7,34,Student weekly: what did you like?,—,—
+student,Teacher 2,Wave 2,7,44,Student weekly: what did you like?,Das Prokramieren,The programming
+student,Teacher 2,Wave 2,7,46,Student weekly: what did you like?,"LLMs, Programmieren","LLMs, programming"
+student,Teacher 2,Wave 1,7,32,Student weekly: what was difficult?,Nix Nix,Nothing nothing
+student,Teacher 2,Wave 1,7,28,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,7,31,Student weekly: what was difficult?,Unsere Gruppe versteht sich nicht,Our group doesn't get along
+student,Teacher 2,Wave 1,7,23,Student weekly: what was difficult?,Das unser Marty gut gesprochen hat,That our Marty spoke well
+student,Teacher 2,Wave 1,7,25,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 1,7,26,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 1,7,27,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 1,7,30,Student weekly: what was difficult?,Ich finde die Sache mit dem microcontroller etwas schwierig,I find the thing with the microcontroller a bit difficult
+student,Teacher 2,Wave 2,7,38,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,7,35,Student weekly: what was difficult?,Das marty geredet hätte,That Marty would have talked
+student,Teacher 2,Wave 2,7,47,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,7,39,Student weekly: what was difficult?,Nix,Nothing
+student,Teacher 2,Wave 2,7,48,Student weekly: what was difficult?,Programmieren war an manchen Stellen schwierig,Programming was difficult in some places
+student,Teacher 2,Wave 2,7,40,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,7,36,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,7,45,Student weekly: what was difficult?,Das wir nicht mit der Marty KI arbeiten konnten,That we couldn't work with the Marty AI
+student,Teacher 2,Wave 2,7,34,Student weekly: what was difficult?,In Gemeinde Gruppen arbeiten,Working in community groups
+student,Teacher 2,Wave 2,7,44,Student weekly: what was difficult?,Das wir nicht mit Marty sprechen konnten,That we couldn't speak with Marty
+student,Teacher 2,Wave 2,7,46,Student weekly: what was difficult?,Nichts,Nothing
+student,Teacher 2,Wave 2,7,43,Student weekly: what was difficult?,Ich fand nicht so gut das die Marty Websiten teilweise nicht funktioniert haben,I didn't find it good that the Marty websites partly didn't work
+student,,Wave 2,3,64,Student weekly: what did you like?,Nicht nur theoretisch sondern auch praktisch.,Not only theoretical but also practical
+student,,Wave 2,3,64,Student weekly: what was difficult?,Nichts,Nothing
+student,,Wave 2,4,64,Student weekly: what did you like?,Das nicht nur Theorie drankommt sondern auch praktisches.,That not only theory but also practical things come up
+student,,Wave 2,4,63,Student weekly: what did you like?,.,.
+student,,Wave 2,4,64,Student weekly: what was difficult?,Genauere Aufgabenstellungen.,More precise task descriptions
+student,,Wave 2,4,63,Student weekly: what was difficult?,Keine,
+student,,Wave 2,5,64,Student weekly: what did you like?,Mehr Theorie die man gebrauchen könnte.,More theory that one could use
+student,,Wave 2,6,64,Student weekly: what did you like?,Das richtige Programmieren,The real programming
+student,,Wave 2,7,63,Student LLM interaction: disliked,Wryxyrxtxzwzsc,Wryxyrxtxzwzsc
+student,,Wave 2,7,64,Student LLM interaction: disliked,.,.
+student,,Wave 2,7,63,Student LLM interaction: liked,Gagversvsgycyxy,Gagversvsgycyxy
+student,,Wave 2,7,64,Student LLM interaction: liked,.,.
+student,,Wave 2,7,64,Student project: didn't like,"Am Anfang war es viel zu einfach,die Programmierung ist wichtiger als Marty durch ein Parkour zu bewegen.",At the beginning it was much too easy; the programming is more important than moving Marty through a parkour.
+student,,Wave 2,7,64,Student project: liked best,Dass man viel selber probieren durfte.,That you were allowed to try a lot yourself
+student,,Wave 2,7,64,Student weekly: what did you like?,Viel Praxis.,Lots of practice
+teacher,Teacher 1,Wave 1,1,Teacher 1,Teacher weekly: difficult / do differently,"Der Fragebogen war sehr lang, dadurch zog es sich sehr, bis alle fertig waren; die Fragestellung bzw. die Bewertung waren zum Teil schwierig","The questionnaire was very long, so it dragged on until everyone was finished; the question wording and the rating were partly difficult"
+teacher,Teacher 1,Wave 2,1,Teacher 1,Teacher weekly: difficult / do differently,"einige Martys funktionierten nicht richtig oder der Akku war leer, das war zum Teil frustrierend für die betroffenen Gruppen","some Martys didn't work properly or the battery was empty, which was partly frustrating for the affected groups"
+teacher,Teacher 1,Wave 1,1,Teacher 1,Teacher weekly: two things liked,"Der Bau des Roboters, die Gruppenarbeit bzgl. der unterschiedlichen Roboter","The building of the robot, the group work regarding the different robots"
+teacher,Teacher 1,Wave 2,1,Teacher 1,Teacher weekly: two things liked,"Inhalte waren einfach, Martys kamen gut an","Contents were easy, Martys were well received"
+teacher,Teacher 1,Wave 1,2,Teacher 1,Teacher weekly: difficult / do differently,"Für mich war es schwierig, beim Bau des Roboters zu helfen, da ich ihn ja selber noch nie gebaut habe. 
+Der Bau war für die LPs teilweise doch recht schwierig.","For me it was difficult to help with building the robot, since I have never built it myself. The building was partly quite difficult for the LPs."
+teacher,Teacher 1,Wave 2,2,Teacher 1,Teacher weekly: difficult / do differently,"Die LPs waren ziemlich albern, aber ich denke das ist einfach das Alter","The LPs were quite silly, but I think that's just the age"
+teacher,Teacher 1,Wave 1,2,Teacher 1,Teacher weekly: two things liked,"Die Motivation der LPs beim Bau des Roboters.
+Die Übungsaufgaben zur Präsentation, da in der Besprechung im Anschluss doch deutlich wurde, dass die LPs es verstanden haben.","The motivation of the LPs when building the robot. The practice tasks for the presentation, since in the discussion afterwards it became clear that the LPs understood it."
+teacher,Teacher 1,Wave 2,2,Teacher 1,Teacher weekly: two things liked,"Das Fuballturnier, Die Aufgaben zu dem theoretischen Teil","The football tournament, the tasks for the theoretical part"
+teacher,Teacher 1,Wave 2,2,Teacher 1,Teacher: anything else,Die Idee mit dem Fußballturnier war mega :-),The idea with the football tournament was mega :-)
+teacher,Teacher 1,Wave 1,4,Teacher 1,Teacher weekly: difficult / do differently,"Mir war einiges unklar, da ich den Marty selbst noch nie kalibriert und gesteuert habe. Dadurch fühlte ich mich zum Teil unsicher und konnte einige Fragen nicht beantworten.",Some things were unclear to me because I have never calibrated and controlled Marty myself. Because of that I felt partly unsure and couldn't answer some questions.
+teacher,Teacher 1,Wave 2,4,Teacher 1,Teacher weekly: difficult / do differently,"Eine Lösung war nicht eindeutig (die Anzahl der Farben in Martys Augen.)
+Eine Frage war ungenau gestellt (wie oft hebt Marty seine Augebrauen während er tanzt? Gemeint war aber nicht „dance“ sondern „celebration“)",One solution was not unambiguous (the number of colours in Marty's eyes). One question was worded imprecisely (how often does Marty raise his eyebrows while he dances? But what was meant was not 'dance' but 'celebration')
+teacher,Teacher 1,Wave 1,4,Teacher 1,Teacher weekly: two things liked,"Die Möglichkeit für die LPs, eigenständig die Funktionen von Marty zu erforschen.",The possibility for the LPs to independently explore Marty's functions.
+teacher,Teacher 1,Wave 2,4,Teacher 1,Teacher weekly: two things liked,Die Idee mit dem Escape-Spiel war richtig schön!,The idea with the escape game was really nice!
+teacher,Teacher 1,Wave 1,5,Teacher 1,Teacher weekly: difficult / do differently,keine,none
+teacher,Teacher 1,Wave 2,5,Teacher 1,Teacher weekly: difficult / do differently,"Die Lernpartner/innen waren zum Teil sehr unmotiviert. Die Zusammenarbeit in einigen Gruppen war sehr schwierig, da sich einige LPs sehr raus gehalten haben. Lag zum Teil aber vielleicht auch am ersten Schultag nach den Ferien.",The learning partners were partly very unmotivated. The collaboration in some groups was very difficult because some LPs kept very much out of it. But partly perhaps also due to the first school day after the holidays.
+teacher,Teacher 1,Wave 1,5,Teacher 1,Teacher weekly: two things liked,"Die Inhalte waren nicht zu schwierig, dadurch waren die Lernpartner motivierter und hatten Lernerfolge. Die Lernpartner konnten viel ausprobieren.","The contents were not too difficult, so the learning partners were more motivated and had learning successes. The learning partners could try out a lot."
+teacher,Teacher 1,Wave 2,5,Teacher 1,Teacher weekly: two things liked,"Die Aufgaben waren an sich sehr auffordernd (Choreographie und Sensortestung)
+Es hat mit den Martys heute alles gut funktioniert.",The tasks were in themselves very inviting (choreography and sensor testing). Everything worked well with the Martys today.
+teacher,Teacher 1,Wave 1,6,Teacher 1,Teacher weekly: difficult / do differently,"Die Technik hat zum Teil nicht funktioniert. Da ich die Thematik selbst nicht getestet habe im Vorwege, konnte ich zum Teil nur wenig helfen und fühlte mich etwas hilflos.","The technology partly didn't work. Since I hadn't tested the subject matter myself in advance, I could only help a little and felt a bit helpless."
+teacher,Teacher 1,Wave 1,6,Teacher 1,Teacher weekly: two things liked,Die Themen an sich waren spannend (Sprache und LED leuchten lassen),The topics in themselves were exciting (speech and making LED light up)
+teacher,Teacher 1,Wave 1,6,Teacher 1,Teacher: anything else,"Für so ein Projekt bräuchten die begleitenden Lehrkräfte denke ich eigene Martys, mit denen sie alles in Ruhe vorher ausprobieren können. Dadurch würden die Probleme der Kinder selber auftauchen und man hätte sie im Vorwege selbst schon gelöst.","For such a project the accompanying teachers would need, I think, their own Martys with which they can try everything out in peace beforehand. That way the children's problems would come up themselves and one would have already solved them in advance."
+teacher,Teacher 1,Wave 1,7,Teacher 1,Teacher project: added value,Durch die Roboter waren die Kids generell sehr motiviert.,Because of the robots the kids were generally very motivated.
+teacher,Teacher 1,Wave 2,7,Teacher 1,Teacher project: added value,"Das Projekt hat einen Mehrwert geschaffen, weil durch das Programmieren eine direkte Steuerung von Marty möglich war. Normalerweise lassen wir in Phase 8 in NIT z.B. LEDs blinken oder erschaffen Töne durch den Piezo. Hier waren z.B. Fußballturniere und Escape-Games möglich, was die meisten Lernpartnerinnen und Lernpartner sehr motiviert hat. Einen Mehrwert sehe ich auch in der Benutzung des Programms „Blockly“, weil es einfach anzuwenden ist und auch schwächere Lernpartnerinnen und Lernpartner motiviert.","The project created added value because programming made direct control of Marty possible. Normally in phase 8 in NIT we e.g. make LEDs blink or create sounds through the piezo. Here e.g. football tournaments and escape games were possible, which motivated most learning partners a lot. I also see added value in the use of the program 'Blockly' because it is easy to use and also motivates weaker learning partners."
+teacher,Teacher 1,Wave 1,7,Teacher 1,Teacher project: challenging,"Die theoretischen Inhalte waren teils sehr komplex. Ich kann nicht sagen, ob davon viel hängen geblieben ist und bin sehr gespannt auf deine Auswertung!
+Ich müsste beim nächsten Mal alles vorher einmal selbst mit einem Marty ausprobieren können. Dann würde ich mich sicherer fühlen und könnte besser helfen.",The theoretical content was partly very complex. I can't say whether much of it stuck and I'm very curious about your evaluation! Next time I would need to be able to try everything out myself with a Marty beforehand. Then I would feel more confident and could help better.
+teacher,Teacher 1,Wave 2,7,Teacher 1,Teacher project: challenging,"Die Präsentationen waren z.T. für die Lernpartnerinnen und Lernpartner zu schwierig. Zu viele Fachbegriffe, zu viel Text und auch die Videos in englischer Sprache waren trotz Untertitel z.T. zu kompliziert. Ein weiteres Problem bestand darin, dass ich häufig beim Bau von Marty überfordert war. Auch beim Programmieren hat nicht immer alles funktioniert und ich hatte öfter selber keine Lösung für die Probleme parat.","The presentations were partly too difficult for the learning partners. Too many technical terms, too much text, and the videos in English were partly too complicated despite subtitles. Another problem was that I was often overwhelmed when building Marty. Also, not everything always worked with the programming and I often didn't have a solution for the problems at hand."
+teacher,Teacher 1,Wave 1,7,Teacher 1,Teacher project: change for the future,"Ich weiß nicht genau wie, aber für meine Lerngruppe hätten die theoretischen Hintergründe noch einfacher sein müssen. Vielleicht mehr Zeit für Spiele/Übungen zur Festigung der behandelten Themen.","I don't know exactly how, but for my learning group the theoretical background would have had to be even simpler. Perhaps more time for games/exercises to consolidate the topics covered."
+teacher,Teacher 1,Wave 2,7,Teacher 1,Teacher project: change for the future,"Ich würde die Präsentationen in einfacherer Sprache verfassen. Ich bräuchte im Vorwege mehr Zeit, um mich selber ausgiebig mit dem Marty zu beschäftigen.",I would write the presentations in simpler language. I would need more time in advance to engage extensively with Marty myself.
+teacher,Teacher 1,Wave 1,7,Teacher 1,Teacher project: liked,Der Bau der Martys und die Kommunikation mit ihnen.,The building of the Martys and the communication with them.
+teacher,Teacher 1,Wave 2,7,Teacher 1,Teacher project: liked,"Der Marty hatte an sich schon einen sehr hohen Aufforderungscharakter. Die Lernpartnerinnen und Lernpartner haben sich überwiegend sehr gern mit ihm beschäftigt und waren motiviert, mit ihm zusammen Dinge zu lernen.",Marty in itself already had a very high inviting character. The learning partners mostly very much enjoyed engaging with him and were motivated to learn things together with him.
+teacher,Teacher 1,Wave 1,7,Teacher 1,Teacher weekly: difficult / do differently,"Die Kinder fanden die Aufgabe nicht so spannend und haben sich schnell mit anderen Dingen beschäftigt bzw. haben Marty andere Dinge „beibringen wollen“. Dadurch habe ich mich heute ein wenig wie die Aufpasserin gefühlt, die immer schauen musste, dass die Kids beim Thema bleiben ;-).",The children didn't find the task so exciting and quickly occupied themselves with other things or wanted to 'teach' Marty other things. Because of that I felt today a bit like the supervisor who always had to make sure the kids stay on topic ;-).
+teacher,Teacher 1,Wave 1,7,Teacher 1,Teacher weekly: two things liked,"Es war wenig Theorie, dadurch hatten die Kinder viel Zeit zum ausprobieren. Die Inhalte waren leicht verständlich.","There was little theory, so the children had a lot of time to try out. The contents were easy to understand."
+teacher,Teacher 1,Wave 1,7,Teacher 1,Teacher: anything else,"Ich fand die Zusammenarbeit mit dir, [name], sehr angenehm und bereichernd. [name] habe ich jetzt nicht so kennen gelernt, aber ich finde es toll, wie viel Zeit ihr beide investiert habt und was dabei herausgekommen ist!","I found the collaboration with you, [name], very pleasant and enriching. I didn't get to know [name] so well, but I think it's great how much time you both invested and what came out of it!"
+teacher,Teacher 1,Wave 2,7,Teacher 1,Teacher: anything else,"Eine weitere Herausforderung ist einfach, wie immer im Schulalltag, dass es schwer ist, alle Lernpartnerinnen und Lernpartner gleichermaßen und motivieren. Vor allem die Mädels aus meiner zweiten Gruppe fühlten sich für die Martys in gewisser Weise schon „zu alt“. Aber das ist ein Problem, was sich einfach häufig nicht lösen lässt.","Another challenge is simply, as always in school life, that it is difficult to motivate all learning partners equally. Especially the girls from my second group already felt in a way 'too old' for the Martys. But that is a problem that simply often cannot be solved."
+teacher,Teacher 2,Wave 1,1,Teacher 2,Teacher weekly: difficult / do differently,"Durch die Zufallsgruppen gab es erwartungsgemäß tatsächlich Schwierigkeiten, weil unsere Lernpartner es nicht gewöhnt sind eingeteilt zu werden, sondern bevorzugt in ihren Peergroups arbeiten.","Because of the random groups there were, as expected, indeed difficulties, because our learning partners are not used to being assigned but prefer to work in their peer groups."
+teacher,Teacher 2,Wave 2,1,Teacher 2,Teacher weekly: difficult / do differently,"Dass alle Martys wirklich funktionieren, und dass nicht von vornherein eine Gruppe gestrichen werden musste.","That all Martys really work, and that a group didn't have to be dropped from the outset."
+teacher,Teacher 2,Wave 1,1,Teacher 2,Teacher weekly: two things liked,Die gut vorbereitete Präsentation und das Interesse der Lernpartner.,The well-prepared presentation and the interest of the learning partners.
+teacher,Teacher 2,Wave 2,1,Teacher 2,Teacher weekly: two things liked,Der große Praxisanteil und die Zeit die die LPs zum experimentieren hatten.,The large practical part and the time the LPs had to experiment.
+teacher,Teacher 2,Wave 1,2,Teacher 2,Teacher weekly: difficult / do differently,"Leider waren die hinterlegten Arbeitsblätter hinter den QR-Codes nicht so dass die Lernpartner sie bearbeiten konnten, da man auf die direkte Erstellungs- Seite gelangt ist. Zudem waren dort auch zuerst die Lösungen angezeigt. 
+Es fiel den LPs teilweise schwer, die Roboter Beine zusammenzubauen.","Unfortunately the worksheets deposited behind the QR codes were not such that the learning partners could work on them, since one got to the direct creation page. In addition, the solutions were also shown there first. It was partly difficult for the LPs to assemble the robot legs."
+teacher,Teacher 2,Wave 1,2,Teacher 2,Teacher weekly: two things liked,"Dass die Lernpartner heite direkt bauen konnten.
+Die Lernspadener waren sehr konzentriert bei der Sache, als es um den theoretischen Teil ging.",That the learning partners could build directly today. The learning partners were very concentrated when it came to the theoretical part.
+teacher,Teacher 2,Wave 1,2,Teacher 2,Teacher: anything else,"Aktuell habe ich keine Idee, wie man die schwierigen Stellen hätte leichter machen können.",Currently I have no idea how the difficult parts could have been made easier.
+teacher,Teacher 2,Wave 1,3,Teacher 2,Teacher weekly: difficult / do differently,"Unabhängig vom Projekt Marty gibt es immer Lernpartner die schneller sind als andere, hier eine clevere Lösung zu finden wie man mit der entstehenden Unruhe umgehen kann.",Independent of the Marty project there are always learning partners who are faster than others; here to find a clever solution for how to deal with the arising restlessness.
+teacher,Teacher 2,Wave 2,3,Teacher 2,Teacher weekly: difficult / do differently,"Ein Team hatte einen sehr strengen Schiedsrichter, das verzögerte die weiteren Durchgänge massiv. Hier wäre evtl. eine kleine Zusatzaufgabe oder genauere Bewertungskonditionen gut gewesen.","One team had a very strict referee, which massively delayed the further rounds. Here a small additional task or more precise rating conditions would possibly have been good."
+teacher,Teacher 2,Wave 1,3,Teacher 2,Teacher weekly: two things liked,Geringe Menge an Theorie und damit viel lesen der Bauanleitung und das Bauen,Small amount of theory and thus a lot of reading the building instructions and the building
+teacher,Teacher 2,Wave 2,3,Teacher 2,Teacher weekly: two things liked,"Ich fand es schön, dass die LPs viel Zeit zum experimentieren und vorbereiten hatten. Die Aktivität mit dem Hindernisparcours war sorgfältig und ansprechend vorbereitet.",I found it nice that the LPs had a lot of time to experiment and prepare. The activity with the obstacle course was carefully and appealingly prepared.
+teacher,Teacher 2,Wave 1,4,Teacher 2,Teacher weekly: difficult / do differently,"evtl. Wäre für die schnellen, die wirklich schon fertig gebaut hatten eine Zwischenübung gut gewesen, damit sie beschäftigt sind. Leider ist mir nicht eingefallen, dass sie die Übung zu den Sprachmodellen hätten machen können.","Possibly an intermediate exercise would have been good for the fast ones who had really already finished building, so that they are occupied. Unfortunately it didn't occur to me that they could have done the exercise on the language models."
+teacher,Teacher 2,Wave 1,4,Teacher 2,Teacher weekly: two things liked,"Kurze Präsi und eingebundene Videos, alle waren konzentriert bei der Sache.","Short presentation and embedded videos, everyone was concentrated on the matter."
+teacher,Teacher 2,Wave 1,5,Teacher 2,Teacher weekly: difficult / do differently,Heute hat es gepasst.,Today it worked out.
+teacher,Teacher 2,Wave 2,5,Teacher 2,Teacher weekly: difficult / do differently,"LP mögen die Gruppenkonstellationen nicht sonderlich, freuen sich deshalb auf nach dem Projekt. Leider auch unmotivierte LPs, die so tun als würden sie nichts verstehen.","LPs don't particularly like the group constellations, therefore look forward to after the project. Unfortunately also unmotivated LPs who pretend they don't understand anything."
+teacher,Teacher 2,Wave 1,5,Teacher 2,Teacher weekly: two things liked,Die Lernpartner haben gut miteinander gearbeitet und sich auch abgewechselt. Die Aufgabe mit der Choreografie fand ich auch gut.,The learning partners worked well together and also took turns. I also liked the task with the choreography.
+teacher,Teacher 2,Wave 2,5,Teacher 2,Teacher weekly: two things liked,"Endlich programmieren, das macht immer Spaß. Zeit um verschiedenes auszuprobieren.","Finally programming, that's always fun. Time to try out various things."
+teacher,Teacher 2,Wave 1,6,Teacher 2,Teacher weekly: difficult / do differently,"Ich war ziemlich überfordert, weil so viele neue Komponenten vermittelt werden mussten und ich bei den aufkommenden Schwierigkeiten nicht wie üblich gut Hilfestellung geben konnte. Die Zeit war zu kurz für die Menge an Inhalten.",I was quite overwhelmed because so many new components had to be conveyed and I couldn't give good assistance as usual with the arising difficulties. The time was too short for the amount of content.
+teacher,Teacher 2,Wave 2,6,Teacher 2,Teacher weekly: difficult / do differently,"Leider hat der Chat mit Marty nicht geklappt, weil der link nicht funktionierte.",Unfortunately the chat with Marty didn't work because the link didn't work.
+teacher,Teacher 2,Wave 1,6,Teacher 2,Teacher weekly: two things liked,Nix,Nothing
+teacher,Teacher 2,Wave 2,6,Teacher 2,Teacher weekly: two things liked,"Programmieren, macht Spaß. Lustige KI Übersetzung eines YouTube Videos.","Programming, is fun. Funny AI translation of a YouTube video."
+teacher,Teacher 2,Wave 1,6,Teacher 2,Teacher: anything else,"Viele Schwierigkeiten, die bei mir zu Frustration geführt haben. Weder kannten die LPs die Laptops, da unsere LPs üblicherweise nur mit iPad arbeiten haben die meisten keine Ahnung wie ein klassischer Windows PC funktioniert. Noch kannten die LP den Editor, also auch hier keine Ahnung, wie sie damit umgehen sollen. Hier machen wir normalerweise eine ausführliche Einweisung, nicht nur damit sich die LP und auch wir Fachbegleiter leichter tun, sondern auch zum Schutz der Laptops. Insgesamt war ich wirklich frustriert, weil auch bei einigen Gruppen zu viele Fehler aufgetreten sind und die Aufgaben nicht wirklich mit Erfolg zu Ende bearbeitet werden konnten. Das wird vermutlich zu viel Frust der LP führen und damit leider zu einer Abneigung zum Thema programmieren.","Many difficulties that led to frustration for me. The LPs didn't know the laptops - since our LPs usually only work with iPads, most have no idea how a classic Windows PC works. Nor did the LPs know the editor, so here too no idea how to handle it. Here we normally do a detailed introduction, not only to make it easier for the LPs and also us subject guides, but also to protect the laptops. Overall I was really frustrated because in some groups too many errors occurred and the tasks couldn't really be completed successfully. This will presumably lead to too much frustration for the LPs and thus unfortunately to an aversion to the topic of programming."
+teacher,Teacher 2,Wave 2,6,Teacher 2,Teacher: anything else,"Es ist frustrierend, wenn man Dinge nicht ändern kann im Ablauf, obwohl man schon im ersten Durchgang festgestellt hat, dass sie so nicht funktionieren.","It is frustrating when you can't change things in the process, even though you already noticed in the first run that they don't work that way."
+teacher,Teacher 2,Wave 1,7,Teacher 2,Teacher project: added value,"Es hat das Thema KI sehr gut aufgegriffen und ist wichtig mit den LPs zu erarbeiten, damit sie mit gesundem Menschenverstand mit LLMs umgehen.",It has taken up the topic of AI very well and is important to work out with the LPs so that they deal with LLMs with common sense.
+teacher,Teacher 2,Wave 2,7,Teacher 2,Teacher project: added value,"Das Thema KI war bisher noch „stiefkindlich“ im Unterricht integriert. Es ist gut,dass die LPshker ein wenig mehrKlarheit undVorsicht bekommen haben.",The topic of AI has so far been integrated into teaching only 'stepmotherly'. It is good that the LPs have gained a little more clarity and caution.
+teacher,Teacher 2,Wave 1,7,Teacher 2,Teacher project: challenging,"Zu viel theoretischer Inhalt, zu wenig Zeit um praktische Erfahrungen zu machen.","Too much theoretical content, too little time to gain practical experience."
+teacher,Teacher 2,Wave 2,7,Teacher 2,Teacher project: challenging,"Technische Schwierigkeiten und Gruppeneinteilung, die per Zufall ausgelost wurden. Unsere LPs sind es gewöhnt eigene Peergroups zu bilden.","Technical difficulties and group allocation, which was drawn at random. Our LPs are used to forming their own peer groups."
+teacher,Teacher 2,Wave 1,7,Teacher 2,Teacher project: change for the future,"Mehr Zeit einplanen und nicht so viel Theorie auf einmal. Dann wirklich zu jedem Teil nicht nur eine Übung einplanen, sondern auch mal mehrere Übungen. Für fitte LPs gerne auch Extraübungen. Zudem würde ich an unserer Schule keine Zufallsgruppen bilden, da dies oft zu unnötigen Konflikten führt. Bei uns sind die LPs es gewohnt sich ihre Gruppen selbst zu suchen.","Plan more time and not so much theory at once. Then really plan not just one exercise for each part, but sometimes several exercises. For fit LPs, extra exercises are also welcome. In addition, I would not form random groups at our school, as this often leads to unnecessary conflicts. Here the LPs are used to choosing their groups themselves."
+teacher,Teacher 2,Wave 2,7,Teacher 2,Teacher project: change for the future,"Doppelte Zeit für all die Inhalte. Mehr praktische Anteile. mehr Einblick in die Programmierungen, aber kleiner anfangen.","Double the time for all the content. More practical parts. More insight into the programming, but start smaller."
+teacher,Teacher 2,Wave 1,7,Teacher 2,Teacher project: liked,"Am liebsten mochte ich die Phasen, in denen die LPs praktisch arbeiten konnten. Das schönste war als Marty fertig war und die LPs Marty in Bewegung versetzen konnten.",I liked best the phases in which the LPs could work practically. The nicest was when Marty was finished and the LPs could make Marty move.
+teacher,Teacher 2,Wave 2,7,Teacher 2,Teacher project: liked,"Ich mochte die praktischen Aktivitäten, bei denen die LPs aktiv werden konnten.",I liked the practical activities in which the LPs could become active.
+teacher,Teacher 2,Wave 1,7,Teacher 2,Teacher weekly: difficult / do differently,"Störende Lernpartner, die herablassend und resistent gegen alles gehen. Aber da könnt ihr nichts für.",Disruptive learning partners who are condescending and resistant to everything. But that's not your fault.
+teacher,Teacher 2,Wave 2,7,Teacher 2,Teacher weekly: difficult / do differently,"Leider konnten die LP einige aktuelle Aufgaben nicht bearbeiten, weil technische Schwierigkeiten bestanden.",Unfortunately the LPs couldn't work on some current tasks because there were technical difficulties.
+teacher,Teacher 2,Wave 1,7,Teacher 2,Teacher weekly: two things liked,"Das Video für die Lernpartner war sehr wertvoll. Die Übung zur Eselsbrücke die hoffentlich einigen LPs die Augen geöffnet hat, wie ein LLM also bei den LPs die KI sinnvoll einzusetzen ist.","The video for the learning partners was very valuable. The exercise on the mnemonic, which hopefully opened some LPs' eyes to how an LLM, i.e. for the LPs the AI, is to be used sensibly."
+teacher,Teacher 2,Wave 2,7,Teacher 2,Teacher weekly: two things liked,Eigenständiges Arbeiten mit den Aufgaben von letzter Woche. Klare Aufgabenstellung hat es den Lernpartnern leicht gemacht die Aufgaben zu bearbeiten.,Independent work with the tasks from last week. Clear task description made it easy for the learning partners to work on the tasks.
+teacher,Teacher 2,Wave 1,7,Teacher 2,Teacher: anything else,"Es war anstrengender als gedacht, weil auch vieles für uns als Fachbegleiter neu war. Auch die Fehleranfälligkeit beim Bau von Marty hat für gewissen Frust gesorgt.","It was more exhausting than expected, because a lot was also new for us as subject guides. Also the error-proneness when building Marty caused some frustration."

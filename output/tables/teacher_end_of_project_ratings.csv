@@ -1,0 +1,26 @@
+teacher,wave,question_ID,value,selected_answer_EN
+Teacher 1,Wave 1,LLM_easy,5.0,5: very easy
+Teacher 1,Wave 1,LLM_engaging,4.0,4: somewhat entertaining
+Teacher 1,Wave 1,project_like,4.0,4: rather good
+Teacher 1,Wave 1,project_learning_teacher,3.0,3: medium
+Teacher 1,Wave 1,project_difficulty_1,3.0,3: moderate
+Teacher 1,Wave 1,project_difficulty_2,3.0,3: moderate
+Teacher 1,Wave 1,LLM_helpful,3.0,3: helpful
+Teacher 2,Wave 1,project_difficulty_2,3.0,3: moderate
+Teacher 2,Wave 1,project_learning_teacher,4.0,4: a lot
+Teacher 2,Wave 1,project_like,3.0,3: neither
+Teacher 2,Wave 1,project_difficulty_1,2.0,2: rather difficult
+Teacher 2,Wave 1,LLM_easy,2.0,2: rather difficult
+Teacher 2,Wave 1,LLM_helpful,3.0,3: helpful
+Teacher 2,Wave 1,LLM_engaging,4.0,4: somewhat entertaining
+Teacher 2,Wave 2,LLM_helpful,,5: I can't say
+Teacher 2,Wave 2,LLM_engaging,3.0,3: neither entertaining nor not entertaining
+Teacher 2,Wave 2,project_like,4.0,4: rather good
+Teacher 2,Wave 2,project_learning_teacher,3.0,3: medium
+Teacher 2,Wave 2,project_difficulty_1,4.0,4: rather easy
+Teacher 2,Wave 2,project_difficulty_2,2.0,2: rather difficult
+Teacher 2,Wave 2,LLM_easy,3.0,3: moderate
+Teacher 1,Wave 2,project_like,4.0,4: rather good
+Teacher 1,Wave 2,project_learning_teacher,3.0,3: medium
+Teacher 1,Wave 2,project_difficulty_2,4.0,4: rather easy
+Teacher 1,Wave 2,project_difficulty_1,3.0,3: moderate

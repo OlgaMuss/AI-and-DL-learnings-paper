@@ -1,0 +1,17 @@
+"scenario","test","chi2","df","p"
+"Original key","time point",23.8107824044191,3,2.73583393847318e-05
+"Original key","time point x teacher",13.9464576474002,3,0.00297894640202287
+"Original key","time point x domain",4.75279275268895,3,0.190820019396807
+"Original key","time point x category",12.927174423934,18,0.795881120992114
+"AI_DA09 rescored","time point",22.6419754313356,3,4.79514074198794e-05
+"AI_DA09 rescored","time point x teacher",15.8047530720205,3,0.00124343489737245
+"AI_DA09 rescored","time point x domain",5.89933116574775,3,0.116612033547071
+"AI_DA09 rescored","time point x category",13.7108348107449,18,0.747737572809177
+"GA16 rescored","time point",24.2079864634406,3,2.26028467272367e-05
+"GA16 rescored","time point x teacher",12.1112547573457,3,0.00701160503412137
+"GA16 rescored","time point x domain",4.68559257135439,3,0.196321322230194
+"GA16 rescored","time point x category",11.4881133532872,18,0.872508330501914
+"Both rescored","time point",22.9949434575383,3,4.04811410055599e-05
+"Both rescored","time point x teacher",13.8789537543635,3,0.00307463420258058
+"Both rescored","time point x domain",5.83285939495272,3,0.120031261522234
+"Both rescored","time point x category",12.2440651628394,18,0.83438398063993

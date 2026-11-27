@@ -1,0 +1,7 @@
+"section","test","chi2","df","p","n_answers","n_students","singular","converged","p_holm"
+"A","robot hardware: occasion x cohort",1.71536479552208,3,0.63352326991302,402,58,FALSE,TRUE,1
+"B","teaching time: occasion x minutes",0.516005579429475,1,0.472550579777633,2447,57,FALSE,TRUE,1
+"B","teaching time without robot-hardware items: occasion x minutes",0.416837856387247,1,0.518519124537471,2233,57,FALSE,TRUE,1
+"D","pressure within class: occasion x pressure",11.2235921137908,3,0.010576276436965,4600,57,FALSE,TRUE,0.0634576586217897
+"E","lesson attended: occasion x attended",0.950672247726288,1,0.329548241461338,2424,56,FALSE,TRUE,1
+"E","lesson interest (within student): occasion x interest",1.40464488405132,1,0.235947411209405,2125,56,FALSE,TRUE,1

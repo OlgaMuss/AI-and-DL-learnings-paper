@@ -1,0 +1,8 @@
+MAILS item,MAILS text,matched knowledge items,learning points
+MAILS_1,I can tell if I am dealing with an AI-based application,"CA12, AI_DA09",AI vs non-AI examples · AI = ability to learn
+MAILS_2,I can program new AI applications,"CI31, UA19, CI29",Supervised = labelled data · Reinforcement = trial & error · Generative vs classify/predict
+MAILS_6,I can design new AI applications,"CI31, UA19, CI29, GA13",Supervised = labelled data · Reinforcement = trial & error · Generative vs classify/predict · GenAI learns patterns from data
+MAILS_7,I can use AI meaningfully to achieve my goals,"GA10, LLMdesign_1, GA13",What a prompt is · Vague prompts → worse answers · GenAI learns patterns from data
+MAILS_5,I can weigh the consequences of using AI for society,"GA16, EA11, EA05",AI & jobs (social impact) · AI environmental impact · AI bias & discrimination
+MAILS_10,I can assess advantages and disadvantages of AI,"GA17, GA04, EA11",Ethical challenges of GenAI · Causes of hallucinations · AI environmental impact
+MAILS_9,I can prevent an AI from influencing my decisions,"EA05, GA04",AI bias & discrimination · Causes of hallucinations

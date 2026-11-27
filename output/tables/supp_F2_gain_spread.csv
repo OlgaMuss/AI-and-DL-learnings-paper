@@ -1,0 +1,8 @@
+,value
+students,50.0
+mean gain (pp),9.019762845849801
+SD of gains (pp),16.396127170086395
+SD expected from noise alone (pp),13.495971969927377
+SD beyond noise (pp),9.31083920839469
+students gaining >= 10 pp,22.0
+students losing >= 10 pp,4.0

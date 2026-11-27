@@ -1,0 +1,21 @@
+question_ID,teacher,wave,T1,T2,T3,T4,T5,T6,T7,mean,reports
+difficulty_1,Teacher 1,Wave 1,4.0,2.0,,3.0,4.0,2.0,3.0,3.0,6
+difficulty_1,Teacher 1,Wave 2,5.0,4.0,,3.0,4.0,,,4.0,4
+difficulty_1,Teacher 2,Wave 1,5.0,3.0,3.0,4.0,3.0,1.0,4.0,3.2857142857142856,7
+difficulty_1,Teacher 2,Wave 2,4.0,,4.0,,2.0,3.0,3.0,3.2,5
+difficulty_2,Teacher 1,Wave 1,4.0,3.0,,5.0,4.0,3.0,3.0,3.6666666666666665,6
+difficulty_2,Teacher 1,Wave 2,5.0,3.0,,5.0,2.0,,,3.75,4
+difficulty_2,Teacher 2,Wave 1,4.0,4.0,3.0,3.0,4.0,3.0,2.0,3.2857142857142856,7
+difficulty_2,Teacher 2,Wave 2,4.0,,4.0,,4.0,3.0,4.0,3.8,5
+engagement,Teacher 1,Wave 1,4.0,4.0,,5.0,5.0,2.0,2.0,3.6666666666666665,6
+engagement,Teacher 1,Wave 2,4.0,3.0,,3.0,2.0,,,3.0,4
+engagement,Teacher 2,Wave 1,3.0,3.0,4.0,3.0,4.0,3.0,5.0,3.5714285714285716,7
+engagement,Teacher 2,Wave 2,4.0,,5.0,,2.0,2.0,3.0,3.2,5
+learning,Teacher 1,Wave 1,4.0,4.0,,4.0,5.0,4.0,3.0,4.0,6
+learning,Teacher 1,Wave 2,5.0,5.0,,3.0,4.0,,,4.25,4
+learning,Teacher 2,Wave 1,4.0,4.0,4.0,3.0,4.0,3.0,4.0,3.7142857142857144,7
+learning,Teacher 2,Wave 2,4.0,,4.0,,4.0,3.0,3.0,3.6,5
+questions,Teacher 1,Wave 1,2.0,4.0,,4.0,4.0,5.0,2.0,3.5,6
+questions,Teacher 1,Wave 2,5.0,2.0,,2.0,2.0,,,2.75,4
+questions,Teacher 2,Wave 1,2.0,3.0,3.0,2.0,3.0,2.0,4.0,2.7142857142857144,7
+questions,Teacher 2,Wave 2,4.0,,3.0,,4.0,2.0,2.0,3.0,5
